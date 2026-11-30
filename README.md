@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,442 active listings from 327 companies** · updated 2026-11-29 02:43 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,434 active listings from 327 companies** · updated 2026-11-30 03:01 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -211,10 +211,6 @@ company's own application page. The data refreshes once a day.
 | **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159055-1) | Nov 4 |
 | **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159054) | Nov 4 |
 | **Fresh Prints** | Customer Support Associate (Pooling) | Philippines (Remote) | [Apply](https://job-boards.greenhouse.io/freshprints/jobs/6239834004) | Nov 2 |
-| **Abbott** | Technical Support Associate (Mandarin-Bilingual) | Philippines - Taguig City | [Apply](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Philippines---Taguig-City/Technical-Support-Associate--Mandarin-Bilingual-_31166389) | Oct 31 |
-| **Regal Rexnord** | Trade Compliance Analyst I | Pasig, Manila, Philippines | [Apply](https://regalrexnord.wd1.myworkdayjobs.com/en-US/Careers/job/Pasig-Manila-Philippines/Trade-Compliance-Analyst-I_R26_05696) | Oct 31 |
-| **Aprio** | Aprio PH - Associate, Audit | Makati City, Metro Manila; Clark, Pampanga | [Apply](https://jobs.lever.co/Aprio/2b8bcc2a-cb53-4bdf-b782-3ffce355afb0) | Oct 30 |
-| **Aprio** | Aprio PH - Associate, CAAS \| Back Office Solutions | Makati City, Metro Manila | [Apply](https://jobs.lever.co/Aprio/2dc327ce-877e-40e0-9658-a5cd96a2d663) | Oct 30 |
 
 ---
 
