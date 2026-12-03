@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,473 active listings from 327 companies** · updated 2026-12-02 17:06 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,485 active listings from 327 companies** · updated 2026-12-03 21:14 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,6 +27,10 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **IKEA Philippines** | Cashier (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965064) | Dec 3 |
+| **SGS** | Data Analyst (Sales Support - exp. with quotations, proposals, data entry, invoice) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000164964294) | Dec 3 |
+| **Angkas** | Jr. Software Engineer (Flutter) | Makati, Philippines | [Apply](https://apply.workable.com/j/F3B4B8E40D) | Dec 3 |
+| **IKEA Philippines** | Sales Associate (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965709) | Dec 3 |
 | **Bosch** | Junior Developer | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164744409) | Dec 2 |
 | **Egis** | Junior ATM Analyst | Pasig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) | Dec 2 |
 | **Delinea** | Advanced Support Engineer I | Home Office (Philippines) | [Apply](https://jobs.ashbyhq.com/delinea/9e838678-126c-4e79-b2e8-e637d2329900) | Dec 1 |
@@ -84,7 +88,6 @@ company's own application page. The data refreshes once a day.
 | **Jollibee Foods Corporation** | Management Trainee - Tigaon, Camarines Sur | Tigaon, Camarines Sur, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/X978W5XR) | Nov 20 |
 | **Western Digital** | Intern - Manufacturing Engineer | Biñan City, LAGUNA, Philippines | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162620259) | Nov 19 |
 | **Workstream** | Business Outreach Associate | Manila, Philippines | [Apply](https://job-boards.greenhouse.io/workstream/jobs/6266001004) | Nov 19 |
-| **SGS** | Data Analyst (Sales Support - exp. with quotations, proposals, data entry) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000162426450) | Nov 19 |
 | **Western Digital** | Intern - Data Analytics | Biñan City, LAGUNA, Philippines | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) | Nov 19 |
 | **General Motors** | Finance & Accounting Intern | Taguig City, National Capital Region (Manila), Philippines | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Taguig-City-National-Capital-Region-Manila-Philippines/Finance---Accounting-Intern_JR-202623988) | Nov 15 |
 | **IQVIA** | Client Services Rep 1 - Logistic Planner | Taguig City, Philippines | [Apply](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Taguig-City-Philippines/Client-Services-Rep-1---Logistic-Planner_R1579638) | Nov 15 |
@@ -101,7 +104,6 @@ company's own application page. The data refreshes once a day.
 | **Mondelez International** | My Pay Advisor UK & I - Fixed-Term | Manila, Philippines | [Apply](https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Manila-Philippines/My-Pay-Advisor-UK---I---Fixed-Term_R-182062) | Nov 14 |
 | **RELX** | Accounting Analyst I | Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Accounting-Analyst-I_R120604) | Nov 14 |
 | **Fresh Prints** | Product Development Associate (Fashion Designer) | The Philippines (Remote) | [Apply](https://job-boards.greenhouse.io/freshprints/jobs/6261089004) | Nov 13 |
-| **Dedale Intelligence** | [Cebu] Commercial Finance Associate | Cebu | [Apply](https://jobs.ashbyhq.com/dedale-intelligence/c31f334b-455d-4ccc-a22e-f735955c8a87) | Nov 13 |
 | **Analog Devices** | Associate Engineer, Equipment Engineering | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Engineer--Equipment-Engineering_R268449) | Nov 13 |
 | **Concentrix** | Facilities Associate-1 | PHL Quezon City - Tera Tower 20th Floor | [Apply](https://cnx.wd1.myworkdayjobs.com/en-US/external_global/job/PHL-Quezon-City---Tera-Tower-20th-Floor/Facilities-Associate-1_R1776209) | Nov 13 |
 | **EastWest Bank** | Account Associate (Alabang) | Muntinlupa City, Metro Manila, Philippines | [Apply](https://www.careers-page.com/eastwest-bank/job/7X7V3YY3) | Nov 13 |
@@ -207,14 +209,9 @@ company's own application page. The data refreshes once a day.
 | **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/Service-Desk-Agent-L1_R0159076) | Nov 4 |
 | **Unisys** | Civil Registry Associate | Cabanatuan City, Philippines | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Cabanatuan-City-Philippines/Civil-Registry-Associate_REQ576723) | Nov 4 |
 | **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159074-2) | Nov 4 |
-| **Lalamove** | Driver Operations Associate - Offline Presence | Angeles, Pampanga | [Apply](https://jobs.lever.co/lalamove/c7b2dbb0-9965-48db-b83c-12498918393c) | Nov 3 |
-| **Aprio** | Aprio PH -  Associate, Audit | Makati City, Metro Manila | [Apply](https://jobs.lever.co/Aprio/031366f4-1193-4705-be75-74c43b22f59f) | Nov 3 |
-| **Johnson & Johnson** | Contact Center Agent | Taguig, National Capital Region (Manila), Philippines | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Taguig-National-Capital-Region-Manila-Philippines/Contact-Center-Agent_R-106938-2) | Nov 3 |
-| **Pilmico** | Feedmill Engineer 1 - Control Room Operator | Iligan, Lanao Del Norte, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000159288430) | Nov 3 |
 | **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159063) | Nov 4 |
 | **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159055-1) | Nov 4 |
 | **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159054) | Nov 4 |
-| **Fresh Prints** | Customer Support Associate | Philippines (Remote) | [Apply](https://job-boards.greenhouse.io/freshprints/jobs/6239834004) | Nov 2 |
 
 ---
 
