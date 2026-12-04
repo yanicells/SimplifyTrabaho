@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,485 active listings from 327 companies** · updated 2026-12-03 21:14 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,448 active listings from 327 companies** · updated 2026-12-04 10:51 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,6 +27,7 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000165160830) | Dec 4 |
 | **IKEA Philippines** | Cashier (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965064) | Dec 3 |
 | **SGS** | Data Analyst (Sales Support - exp. with quotations, proposals, data entry, invoice) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000164964294) | Dec 3 |
 | **Angkas** | Jr. Software Engineer (Flutter) | Makati, Philippines | [Apply](https://apply.workable.com/j/F3B4B8E40D) | Dec 3 |
@@ -143,7 +144,6 @@ company's own application page. The data refreshes once a day.
 | **Turnitin** | Technical Support Representative, Tier 1, Philippines Remote (For Pooling Only) | Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/TurnitinLLC/744000160590534) | Nov 9 |
 | **Reolink** | Customer Service Representative-Up to 34K + HMO & Meals \| Night Shift(Ortigas) | The Orient Square, F. Ortigas Jr. Rd, Ortigas Center, Pasig, 1600 Metro Manila, Philippines | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4485893009) | Nov 9 |
 | **Accor** | Front Office Admin Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160541174) | Nov 9 |
-| **NICE** | Associate Technical Account Manager (Customer Success Manager) | Philippines - Manila | [Apply](https://boards.eu.greenhouse.io/nice/jobs/5029500101?gh_jid=5029500101) | Nov 9 |
 | **Bosch** | Customer Service Associate (Roadside Assistance) - Level 1 I Open for Fresh Graduate I Urgent Hiring! | Tauig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160527929) | Nov 9 |
 | **Analog Devices** | Associate Test Engineer - Product Development | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Test-Engineer---Product-Development_R266527) | Nov 9 |
 | **Angkas** | Field Admin Associate | Cebu City, Philippines | [Apply](https://apply.workable.com/j/728B59BC35) | Nov 9 |
@@ -195,23 +195,6 @@ company's own application page. The data refreshes once a day.
 | **RELX** | Legal Editor I | Philippines | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Iloilo/Legal-Editor-I_R120446-1) | Nov 5 |
 | **Genpact** | Associate - Customer Care - Non - Voice 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Non---Voice-5A_JR10028939) | Nov 5 |
 | **RELX** | Command Center Engineer I | Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Command-Center-Engineer-I_R120340) | Nov 5 |
-| **Accor** | Junior Sous Chef - Baker | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000159568481) | Nov 4 |
-| **Aprio** | Aprio PH - Associate, Tax Professional Practices Group | Clark, Pampanga; Makati City, Metro Manila | [Apply](https://jobs.lever.co/Aprio/2d0c2daf-fa57-4fdc-ba5e-1c1f01ed18c9) | Nov 4 |
-| **IQVIA** | Associate Consultant, Research Consulting | Makati City, Philippines | [Apply](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Makati-City-Philippines/Associate-Consultant--Research-Consulting_R1577828) | Nov 4 |
-| **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159057) | Nov 4 |
-| **Unisys** | Civil Registry Associate | Philippines | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/PSA-Tarlac/Civil-Registry-Associate_REQ576721) | Nov 4 |
-| **Wells Fargo** | Customer Service Representative, Global Payments & Liquidity - Technical Support | Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/TAGUIG-CITY-00/Customer-Service-Representative--Global-Payments---Liquidity---Technical-Support_R-583524-1) | Nov 4 |
-| **Angkas** | Onboarding Associate - Lipa | Lipa City, Philippines | [Apply](https://apply.workable.com/j/A61357C199) | Nov 4 |
-| **RELX** | Telesales Rep I | Philippines | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Telesales-Rep-I_R120637) | Nov 4 |
-| **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159065) | Nov 4 |
-| **Unisys** | Tech Svc Desk - L1 | Citynet - Mandaluyong City | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Citynet---Mandaluyong-City/Tech-Svc-Desk---L1_REQ576849) | Nov 4 |
-| **Angkas** | Onboarding Associate | Makati City, Philippines | [Apply](https://apply.workable.com/j/CC58324BEE) | Nov 4 |
-| **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/Service-Desk-Agent-L1_R0159076) | Nov 4 |
-| **Unisys** | Civil Registry Associate | Cabanatuan City, Philippines | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Cabanatuan-City-Philippines/Civil-Registry-Associate_REQ576723) | Nov 4 |
-| **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159074-2) | Nov 4 |
-| **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159063) | Nov 4 |
-| **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159055-1) | Nov 4 |
-| **NCR Voyix** | L1 Support | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/L1-Support_R0159054) | Nov 4 |
 
 ---
 
