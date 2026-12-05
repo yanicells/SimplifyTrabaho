@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,448 active listings from 327 companies** · updated 2026-12-04 10:51 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,446 active listings from 327 companies** · updated 2026-12-05 03:12 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -34,6 +34,7 @@ company's own application page. The data refreshes once a day.
 | **IKEA Philippines** | Sales Associate (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965709) | Dec 3 |
 | **Bosch** | Junior Developer | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164744409) | Dec 2 |
 | **Egis** | Junior ATM Analyst | Pasig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) | Dec 2 |
+| **Lone Wolf Technologies** | Associate Technical Writer | Manila, Philippines | [Apply](https://jobs.lever.co/lwolf/9b0e5e27-095f-444a-947b-694a8dcd61f4) | Dec 1 |
 | **Delinea** | Advanced Support Engineer I | Home Office (Philippines) | [Apply](https://jobs.ashbyhq.com/delinea/9e838678-126c-4e79-b2e8-e637d2329900) | Dec 1 |
 | **Anthesis Group** | Junior Consultant (Fixed-Term) | Manila, Philippines | [Apply](https://anthesisgroup.pinpointhq.com/en/postings/16daaa91-9392-4de7-b19d-23a4922eee79) | Dec 1 |
 | **Jollibee Foods Corporation** | Management Trainee - Lipa, Batangas | Lipa City, Batangas, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/Y674V3Y5) | Dec 1 |
@@ -180,21 +181,6 @@ company's own application page. The data refreshes once a day.
 | **Angkas** | Admin and Onboarding Associate - Lipa | Lipa City, Philippines | [Apply](https://apply.workable.com/j/BF83D0FD8D) | Nov 6 |
 | **AECOM** | Specialist I, P&T, Payroll (SEA) | City of Taguig, BONIFACIO STOPOVER, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000160128540) | Nov 6 |
 | **NCR Voyix** | Service Desk L1 Agent | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/Service-Desk-L1-Agent_R0159061) | Nov 6 |
-| **Cushman & Wakefield** | Junior Talent Acquisition Coordinator, North America | Taguig, Philippines | [Apply](https://cw.wd1.myworkdayjobs.com/en-US/External/job/Taguig-Philippines/Junior-Talent-Acquisition-Coordinator--North-America_R341466-1) | Nov 5 |
-| **Genpact** | Associate - Insurance - Life 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Insurance---Life-5A_JR10030668) | Nov 5 |
-| **Johnson & Johnson** | Procurement Invoice Associate (Day Shift) | Taguig, National Capital Region (Manila), Philippines | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Taguig-National-Capital-Region-Manila-Philippines/Procurement-Invoice-Associate--Day-Shift-_R-109025) | Nov 5 |
-| **Manulife** | Financial Sales Associate | Pasig City | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Pasig-City/Financial-Sales-Associate_JR26101205) | Nov 5 |
-| **RELX** | Legal Editor I | Philippines | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Iloilo/Legal-Editor-I_R120445-1) | Nov 5 |
-| **TSYS** | Accountant I | QUEZON CITY, PHILIPPINES | [Apply](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/QUEZON-CITY--PHILIPPINES/Accountant-I_R0075241) | Nov 5 |
-| **Wells Fargo** | Customer Service Representative - Global Payments & Liquidity, NSG | TAGUIG CITY | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/TAGUIG-CITY-00/Customer-Service-Representative---Global-Payments---Liquidity--NSG_R-584696) | Nov 5 |
-| **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10028848) | Nov 5 |
-| **Johnson & Johnson** | Procurement Invoice Associate (Night Shift) | Taguig, National Capital Region (Manila), Philippines | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Taguig-National-Capital-Region-Manila-Philippines/Procurement-Invoice-Associate--Night-Shift-_R-109020) | Nov 5 |
-| **Manulife** | Financial Sales Associate | Pasig City | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Pasig-City/Financial-Sales-Associate_JR26110175-1) | Nov 5 |
-| **RELX** | Legal Editor I | Philippines | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Iloilo/Legal-Editor-I_R120449) | Nov 5 |
-| **Genpact** | Associate - Insurance - Life 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Insurance---Life-5A_JR10030667) | Nov 5 |
-| **RELX** | Legal Editor I | Philippines | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Iloilo/Legal-Editor-I_R120446-1) | Nov 5 |
-| **Genpact** | Associate - Customer Care - Non - Voice 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Non---Voice-5A_JR10028939) | Nov 5 |
-| **RELX** | Command Center Engineer I | Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Command-Center-Engineer-I_R120340) | Nov 5 |
 
 ---
 
