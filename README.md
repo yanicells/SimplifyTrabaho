@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,446 active listings from 327 companies** · updated 2026-12-05 03:12 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,441 active listings from 327 companies** · updated 2026-12-06 02:51 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,11 +27,11 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **IKEA Philippines** | Cashier (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000165370369) | Dec 5 |
 | **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000165160830) | Dec 4 |
-| **IKEA Philippines** | Cashier (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965064) | Dec 3 |
+| **IKEA Philippines** | Sales Associate (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965709) | Dec 3 |
 | **SGS** | Data Analyst (Sales Support - exp. with quotations, proposals, data entry, invoice) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000164964294) | Dec 3 |
 | **Angkas** | Jr. Software Engineer (Flutter) | Makati, Philippines | [Apply](https://apply.workable.com/j/F3B4B8E40D) | Dec 3 |
-| **IKEA Philippines** | Sales Associate (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965709) | Dec 3 |
 | **Bosch** | Junior Developer | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164744409) | Dec 2 |
 | **Egis** | Junior ATM Analyst | Pasig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) | Dec 2 |
 | **Lone Wolf Technologies** | Associate Technical Writer | Manila, Philippines | [Apply](https://jobs.lever.co/lwolf/9b0e5e27-095f-444a-947b-694a8dcd61f4) | Dec 1 |
@@ -80,7 +80,6 @@ company's own application page. The data refreshes once a day.
 | **Kasa** | Leasing Sales Agent (International - Philippines) | Remote (Philippines) | [Apply](https://job-boards.greenhouse.io/kasa/jobs/8209171003) | Nov 23 |
 | **Lalamove** | Driver Operations Associate - Driver Assistance | Quezon City, Metro Manila | [Apply](https://jobs.lever.co/lalamove/bf44f80e-f99f-4eef-a3e7-a33d8b759984) | Nov 23 |
 | **Lalamove** | Driver Operations Associate (Offline Presence) | Angeles, Pampanga | [Apply](https://jobs.lever.co/lalamove/ff987dbc-f85a-40b8-a1b1-1cb7cd1f809a) | Nov 23 |
-| **IKEA Philippines** | Sales Associate (Part-Time), IKEA Pasay City | Pasay City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000163005898) | Nov 22 |
 | **Jollibee Foods Corporation** | Management Trainee - Labo, Camarines Norte | Labo, Camarines Norte, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/X978XR63) | Nov 21 |
 | **AECOM** | Specialist I, P&T, Payroll (Middle East) | Taguig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000162697059) | Nov 20 |
 | **Accor** | COMMIS I (Hot, Cold, Pastry) | Manila, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000162683959) | Nov 20 |
@@ -173,14 +172,7 @@ company's own application page. The data refreshes once a day.
 | **AECOM** | Specialist I, P&T, Payroll (ANZ) | City of Taguig, BONIFACIO STOPOVER, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000160244829) | Nov 6 |
 | **Delivery Hero** | Associate, Demand Planning | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000160157650) | Nov 6 |
 | **Pilmico** | Associate Animal Nutritionist - Gamefowl | Iligan, Lanao Del Norte, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000160089447) | Nov 6 |
-| **3M** | Customer Service Representative (Spanish) | PH, Taguig | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/PH-Taguig/Customer-Service-Representative--Spanish-_R01173438) | Nov 6 |
-| **Analog Devices** | Associate Engineer, Process Sustaining Engineering | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Engineer--Process-Sustaining-Engineering_R268444) | Nov 6 |
-| **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: Plaza, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Plaza-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10033200) | Nov 6 |
-| **NCR Voyix** | Service Desk L1 Agent | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/Service-Desk-L1-Agent_R0159056) | Nov 6 |
-| **RELX** | Workforce Analyst I | PHL-RE Shared Services-Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/PHL-RE-Shared-Services-Manila/Workforce-Analyst-I_R120520) | Nov 6 |
-| **Angkas** | Admin and Onboarding Associate - Lipa | Lipa City, Philippines | [Apply](https://apply.workable.com/j/BF83D0FD8D) | Nov 6 |
 | **AECOM** | Specialist I, P&T, Payroll (SEA) | City of Taguig, BONIFACIO STOPOVER, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000160128540) | Nov 6 |
-| **NCR Voyix** | Service Desk L1 Agent | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/Service-Desk-L1-Agent_R0159061) | Nov 6 |
 
 ---
 
