@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,441 active listings from 327 companies** · updated 2026-12-06 02:51 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,449 active listings from 327 companies** · updated 2026-12-07 02:56 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,10 +27,20 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **Genpact** | Associate - Insurance Broker 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Insurance-Broker-5A_JR10036772) | Dec 7 |
+| **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000165549289) | Dec 7 |
+| **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10036602) | Dec 7 |
+| **Genpact** | Associate - Customer Care - Collections 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Collections-5A_JR10034220) | Dec 7 |
+| **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10032341) | Dec 7 |
+| **SGS** | Data Analyst (exp. with data entry or invoicing) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000165538499) | Dec 6 |
+| **Genpact** | Associate - BCM - Core Ops 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---BCM---Core-Ops-5A_JR10032746) | Dec 7 |
+| **Genpact** | Associate - Customer Care - Collections 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Collections-5A_JR10034217) | Dec 7 |
+| **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10035819) | Dec 7 |
 | **IKEA Philippines** | Cashier (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000165370369) | Dec 5 |
-| **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000165160830) | Dec 4 |
+| **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Blended-5A_JR10031496) | Dec 7 |
+| **Genpact** | Associate - BCM - Core Ops 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---BCM---Core-Ops-5A_JR10035263) | Dec 7 |
+| **Genpact** | Associate - Customer Care - Collections 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Collections-5A_JR10034219) | Dec 7 |
 | **IKEA Philippines** | Sales Associate (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965709) | Dec 3 |
-| **SGS** | Data Analyst (Sales Support - exp. with quotations, proposals, data entry, invoice) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000164964294) | Dec 3 |
 | **Angkas** | Jr. Software Engineer (Flutter) | Makati, Philippines | [Apply](https://apply.workable.com/j/F3B4B8E40D) | Dec 3 |
 | **Bosch** | Junior Developer | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164744409) | Dec 2 |
 | **Egis** | Junior ATM Analyst | Pasig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) | Dec 2 |
@@ -125,19 +135,16 @@ company's own application page. The data refreshes once a day.
 | **Analog Devices** | Associate Specialist, New Product Logistics | Philippines, Cavite (jp) | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Associate-Specialist--New-Product-Logistics_R266942) | Nov 12 |
 | **Concentrix** | Specialist I, Governance, Risk and Compliance (TCF) | PHL Mandaluyong City - Megamall | [Apply](https://cnx.wd1.myworkdayjobs.com/en-US/external_global/job/PHL-Mandaluyong-City---Megamall/Specialist-I--Governance--Risk-and-Compliance--TCF-_R1763372) | Nov 11 |
 | **General Motors** | Travel & Expense Audit Intern | Taguig City, National Capital Region (Manila), Philippines | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Taguig-City-National-Capital-Region-Manila-Philippines/Travel---Expense-Audit-Intern_JR-202623727) | Nov 11 |
-| **Genpact** | Associate - F&A - I2C 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---F-A---I2C-5A_JR10033612) | Nov 11 |
 | **Manulife** | Compliance Associate - GA & OA | Quezon City | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Quezon-City/Compliance-Associate---GA---OA_JR26091307-1) | Nov 11 |
 | **Wells Fargo** | Customer Service Representative (Spanish Bilingual) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Customer-Service-Representative--Spanish-Bilingual-_R-586477) | Nov 11 |
 | **Angkas** | Biker Marketing Associate - Laguna | Biñan, Philippines | [Apply](https://apply.workable.com/j/95E72C6A59) | Nov 11 |
 | **AIA Philippines** | Insurance Operations Associate | Makati, PH-AIA Philippines | [Apply](https://aia.wd3.myworkdayjobs.com/en-US/External/job/Makati-PH-AIA-Philippines/Insurance-Operations-Associate_JR-71859) | Nov 10 |
 | **Analog Devices** | Associate Engineer, Embedded Software | Philippines, Bonifacio Global City | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Bonifacio-Global-City/Associate-Engineer--Embedded-Software_R267193) | Nov 10 |
-| **Genpact** | ALABANG CUSTOMER SERVICE REPRESENTATIVE | Muntinlupa City JP | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/Muntinlupa-City-JP/ALABANG-CUSTOMER-SERVICE-REPRESENTATIVE_JR10035162) | Nov 10 |
 | **IQVIA** | Reference File Maintainer Assoc | Taguig City, Philippines | [Apply](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Taguig-City-Philippines/Reference-File-Maintainer-Assoc_R1578928) | Nov 10 |
 | **Maersk** | Accounting Associate | Philippines, Pasig, 1600 | [Apply](https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/Philippines-Pasig-1600/Accounting-Associate_R201959) | Nov 10 |
 | **Procter & Gamble** | [P&G Leadership Camp] May/June 2027 Start Date Finance and Accounting Internship | Taguig City | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/Taguig-City/XMLNAME--P-G-Leadership-Camp--May-June-2027-Start-Date-Finance-and-Accounting-Internship_R000162186) | Nov 10 |
 | **TSYS** | Associate Sales Operations | QUEZON CITY, PHILIPPINES | [Apply](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/QUEZON-CITY--PHILIPPINES/Associate-Sales-Operations_R0077014) | Nov 10 |
 | **Analog Devices** | Associate Analyst - BE Manufacturing Analytics and Automation | Philippines, Cavite (jp) | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Associate-Analyst---BE-Manufacturing-Analytics-and-Automation_R266163) | Nov 10 |
-| **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Blended-5A_JR10034887) | Nov 10 |
 | **Procter & Gamble** | [P&G LEADERSHIP CAMP] May/June 2027 Start Date Brand Management Internship | Taguig City | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/Taguig-City/XMLNAME--P-G-LEADERSHIP-CAMP--May-June-2027-Start-Date-Brand-Management-Internship_R000162188) | Nov 10 |
 | **Procter & Gamble** | [P&G Leadership Camp] May/June 2027 Start Date Product Supply Management Internship | Philippines | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/Cabuyao-Laguna/XMLNAME--P-G-Leadership-Camp--May-June-2027-Start-Date-Product-Supply-Management-Internship_R000162185) | Nov 10 |
 | **Procter & Gamble** | [P&G Leadership Camp] May/June 2027 Start Date Information Technology Internship | Taguig City | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/Taguig-City/XMLNAME--P-G-Leadership-Camp--May-June-2027-Start-Date-Information-Technology-Internship_R000162184) | Nov 10 |
@@ -158,21 +165,6 @@ company's own application page. The data refreshes once a day.
 | **Accor** | Amenity Runner Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160534059) | Nov 9 |
 | **3M** | Customer Service Representative | PH, Taguig | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/PH-Taguig/Customer-Service-Representative_R01173441) | Nov 8 |
 | **Accor** | Bellman Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160530549) | Nov 9 |
-| **Analog Devices** | Associate PM, Project / Program Management (Admin) | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-PM--Project---Program-Management--Admin-_R268476-1) | Nov 7 |
-| **Concentrix** | Associate, Operations Reporting | Philippines | [Apply](https://cnx.wd1.myworkdayjobs.com/en-US/external_global/job/PHL-Baguio-City---TechnoHub-B/Associate--Operations-Reporting_R1760891) | Nov 7 |
-| **Deutsche Bank** | Investment Banking - Operations Expert, FIC Middle Office - Associate | Manila Net Quad Center | [Apply](https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Manila-Net-Quad-Center/Investment-Banking---Operations-Expert--FIC-Middle-Office---Associate_R0455813-1) | Nov 7 |
-| **NCR Voyix** | HR Shared Services Associate (I) | CEBU CITY, PHL | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_apac/job/CEBU-CITY-PHL/HR-Shared-Services-Associate--I-_R0159165-1) | Nov 7 |
-| **RELX** | Fulfillment Analyst I | Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Fulfillment-Analyst-I_R119504) | Nov 7 |
-| **Unisys** | Civil Registry Associate | Cabanatuan City, Philippines | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Cabanatuan-City-Philippines/Civil-Registry-Associate_REQ576930) | Nov 7 |
-| **Wells Fargo** | Customer Service Representative, GPL- Dual Verification (Back-Office Support) | TAGUIG CITY | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/TAGUIG-CITY-00/Customer-Service-Representative--GPL--Dual-Verification--Back-Office-Support-_R-584809) | Nov 7 |
-| **Analog Devices** | Associate Engineer, Product Engineering (Mfg.) | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Engineer--Product-Engineering--Mfg-_R268422) | Nov 7 |
-| **Concentrix** | Specialist I, Governance, Risk & Compliance | PHL Cebu City - The Link | [Apply](https://cnx.wd1.myworkdayjobs.com/en-US/external_global/job/PHL-Cebu-City---The-Link/Specialist-I--Governance--Risk---Compliance_R1779420) | Nov 7 |
-| **Unisys** | Civil Registry Associate | San Pablo, Philippines | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/San-Pablo-Philippines/Civil-Registry-Associate_REQ576929) | Nov 7 |
-| **Wells Fargo** | Customer Service Representative - Global Payments & Liquidity, NSG Customer Outreach | TAGUIG CITY | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/TAGUIG-CITY-00/Customer-Service-Representative---Global-Payments---Liquidity--NSG-Customer-Outreach_R-584687) | Nov 7 |
-| **AECOM** | Specialist I, P&T, Payroll (ANZ) | City of Taguig, BONIFACIO STOPOVER, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000160244829) | Nov 6 |
-| **Delivery Hero** | Associate, Demand Planning | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000160157650) | Nov 6 |
-| **Pilmico** | Associate Animal Nutritionist - Gamefowl | Iligan, Lanao Del Norte, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000160089447) | Nov 6 |
-| **AECOM** | Specialist I, P&T, Payroll (SEA) | City of Taguig, BONIFACIO STOPOVER, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000160128540) | Nov 6 |
 
 ---
 
