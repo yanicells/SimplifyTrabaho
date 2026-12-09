@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,445 active listings from 327 companies** · updated 2026-12-08 07:19 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,454 active listings from 327 companies** · updated 2026-12-09 06:15 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,11 +27,14 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **Jollibee Foods Corporation** | Management Trainee - San Pascual, Batangas | San Pascual, Batangas, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/V67XR546) | Dec 9 |
+| **SGS** | Admin Clerk, Geochem (w/ experience in invoicing, data entry, profiling or job registration background) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000166128640) | Dec 9 |
+| **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000166124899) | Dec 9 |
+| **SGS** | Junior Data & Automation Engineer | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000166084349) | Dec 9 |
 | **Esquire Financing** | Application Associate | Taguig, Metro Manila, Philippines | [Apply](https://www.careers-page.com/esquire/job/V67XX5XR) | Dec 8 |
 | **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Blended-5A_JR10029189) | Dec 8 |
 | **IKEA Philippines** | Cashier (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000165912174) | Dec 8 |
 | **Palmetto** | Associate TA Partner | Remote - Philippines | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5502962008) | Dec 7 |
-| **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000165691077) | Dec 7 |
 | **Workstream** | Business Outreach Associate | Manila, Philippines | [Apply](https://job-boards.greenhouse.io/workstream/jobs/6281617004) | Dec 7 |
 | **Aprio** | Aprio PH - Accounting Associate (Technology) - Clark | Clark, Pampanga | [Apply](https://jobs.lever.co/Aprio/ea13afbc-4297-492d-b45c-168887fd6cb3) | Dec 7 |
 | **Genpact** | Associate - Insurance Broker 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Insurance-Broker-5A_JR10036772) | Dec 7 |
@@ -130,9 +133,7 @@ company's own application page. The data refreshes once a day.
 | **Wells Fargo** | Associate Customer Service Representative - Fresh Graduates (Pampanga Job Fair) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Fresh-Graduates--Pampanga-Job-Fair-_R-587309-1) | Nov 13 |
 | **Wells Fargo** | Associate Fraud & Claims Operations Representative (Pampanga Job Fair) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative--Pampanga-Job-Fair-_R-587310) | Nov 13 |
 | **AECOM** | Executive Assistant I, Corporate Services | Taguig City, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000161240289) | Nov 12 |
-| **Ninja Van** | People Development and Engagement Intern | Taguig, Philippines | [Apply](https://jobs.lever.co/ninjavan/896c3ce8-a0fc-42c3-a0de-60d8e938f3c2) | Nov 12 |
 | **Analog Devices** | Associate Engineer, Reliability Hardware and System Engineering (Burn-in Engineering) | Philippines, Cavite (jp) | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Associate-Engineer--Reliability-Hardware-and-System-Engineering--Burn-in-Engineering-_R268716) | Nov 12 |
-| **Jollibee Foods Corporation** | Management Trainee - San Ildefonso, Bulacan | Baliuag, Bulacan, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/7X7V7963) | Nov 12 |
 | **RELX** | Legal Editor I | Philippines | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Iloilo/Legal-Editor-I_R120444-1) | Nov 12 |
 | **Analog Devices** | Engineer Student Intern | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Engineer-Student-Intern_R268314) | Nov 12 |
 | **RELX** | Accounts P/R Coordinator I | Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Accounts-P-R-Coordinator-I_R120440) | Nov 12 |
@@ -155,17 +156,11 @@ company's own application page. The data refreshes once a day.
 | **Turnitin** | Technical Support Representative, Tier 1, Philippines Remote (For Pooling Only) | Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/TurnitinLLC/744000160590534) | Nov 9 |
 | **Reolink** | Customer Service Representative-Up to 34K + HMO & Meals \| Night Shift(Ortigas) | The Orient Square, F. Ortigas Jr. Rd, Ortigas Center, Pasig, 1600 Metro Manila, Philippines | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4485893009) | Nov 9 |
 | **Accor** | Front Office Admin Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160541174) | Nov 9 |
-| **Bosch** | Customer Service Associate (Roadside Assistance) - Level 1 I Open for Fresh Graduate I Urgent Hiring! | Tauig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160527929) | Nov 9 |
-| **Analog Devices** | Associate Test Engineer - Product Development | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Test-Engineer---Product-Development_R266527) | Nov 9 |
-| **Angkas** | Field Admin Associate | Cebu City, Philippines | [Apply](https://apply.workable.com/j/728B59BC35) | Nov 9 |
 | **Procter & Gamble** | May/June 2027 Human Resources Internship | Taguig City | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/Taguig-City/May-June-2027-Human-Resources-Internship_R000162189) | Nov 10 |
 | **Accor** | Culinary Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160540569) | Nov 9 |
 | **Procter & Gamble** | [P&G Leadership Camp] May/June 2027 Start Date Sales Management Internship | Taguig City | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/Taguig-City/XMLNAME--P-G-Leadership-Camp--May-June-2027-Start-Date-Sales-Management-Internship_R000162183) | Nov 10 |
 | **Accor** | Raffles Butler Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160539579) | Nov 9 |
 | **Accor** | Door Greeter Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160538989) | Nov 9 |
-| **Accor** | Engineering Admin Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160537250) | Nov 9 |
-| **Accor** | Amenity Runner Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160534059) | Nov 9 |
-| **Accor** | Bellman Intern | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000160530549) | Nov 9 |
 
 ---
 
