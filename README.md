@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,448 active listings from 327 companies** · updated 2026-12-10 10:03 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,439 active listings from 327 companies** · updated 2026-12-11 11:14 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,14 +27,16 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **SGS** | Data Analyst (exp. with sales, data entry or invoicing) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000166589809) | Dec 11 |
+| **IKEA Philippines** | Cashier | Mandaue, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000166583809) | Dec 11 |
+| **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000166552639) | Dec 11 |
+| **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000166552589) | Dec 11 |
 | **EastWest Bank** | Safety and Security Systems Associate | Makati City, Metro Manila, Philippines | [Apply](https://www.careers-page.com/eastwest-bank/job/RYV8V43X) | Dec 10 |
 | **MR DIY Philippines** | Store Cashier - Mango Square Mall | Cebu City, Cebu, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/3W7Y545W) | Dec 10 |
-| **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000166383910) | Dec 10 |
 | **SGS** | Laboratory Analyst I - MicroLab | Makati City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000166382064) | Dec 10 |
 | **Aprio** | Aprio PH - Audit Associate | Clark, Pampanga; Makati City, Metro Manila | [Apply](https://jobs.lever.co/Aprio/e34c989a-55fc-442c-a86f-82958cf3b7ef) | Dec 10 |
 | **Ninja Van** | Admin Intern | Cabuyao, Laguna, Philippines | [Apply](https://jobs.lever.co/ninjavan/ebebdaa7-c7a8-4b54-b667-08335b8db9bf) | Dec 10 |
 | **MR DIY Philippines** | Store Cashier - J&F Mall Bislig | Bislig, Surigao del Sur, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/5W74VXW3) | Dec 10 |
-| **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000166327949) | Dec 10 |
 | **MR DIY Philippines** | Store Cashier - Quezon Ave Masbate (ZQAM) | Masbate City, Masbate, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/93V89WR6) | Dec 10 |
 | **MR DIY Philippines** | Store Cashier - Gaisano Main Bacolod | Bacolod, Negros Occidental, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/7X78Y3RX) | Dec 10 |
 | **AFRY** | New Graduate Site Documentary Controller | Negros Occidental, Philippines | [Apply](https://jobs.smartrecruiters.com/AFRY/744000166240641) | Dec 9 |
@@ -59,16 +61,15 @@ company's own application page. The data refreshes once a day.
 | **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10036602) | Dec 7 |
 | **Genpact** | Associate - Customer Care - Collections 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Collections-5A_JR10034220) | Dec 7 |
 | **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10032341) | Dec 7 |
-| **SGS** | Data Analyst (exp. with data entry or invoicing) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000165538499) | Dec 6 |
+| **IKEA Philippines** | Sales Associate (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965709) | Dec 3 |
+| **Angkas** | Jr. Software Engineer (Flutter) | Makati, Philippines | [Apply](https://apply.workable.com/j/F3B4B8E40D) | Dec 3 |
 | **Genpact** | Associate - BCM - Core Ops 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---BCM---Core-Ops-5A_JR10032746) | Dec 7 |
 | **Genpact** | Associate - Customer Care - Collections 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Collections-5A_JR10034217) | Dec 7 |
 | **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10035819) | Dec 7 |
-| **IKEA Philippines** | Sales Associate (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965709) | Dec 3 |
-| **Angkas** | Jr. Software Engineer (Flutter) | Makati, Philippines | [Apply](https://apply.workable.com/j/F3B4B8E40D) | Dec 3 |
-| **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Blended-5A_JR10031496) | Dec 7 |
-| **Genpact** | Associate - BCM - Core Ops 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---BCM---Core-Ops-5A_JR10035263) | Dec 7 |
 | **airSlate** | Junior Partner CSM | Philippines | [Apply](https://jobs.lever.co/airslate/ae01d31e-0c16-46d9-8df7-1f3b50dbb603) | Dec 2 |
 | **Egis** | Junior ATM Analyst | Pasig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) | Dec 2 |
+| **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Blended-5A_JR10031496) | Dec 7 |
+| **Genpact** | Associate - BCM - Core Ops 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---BCM---Core-Ops-5A_JR10035263) | Dec 7 |
 | **Lone Wolf Technologies** | Associate Technical Writer | Manila, Philippines | [Apply](https://jobs.lever.co/lwolf/9b0e5e27-095f-444a-947b-694a8dcd61f4) | Dec 1 |
 | **Delinea** | Advanced Support Engineer I | Home Office (Philippines) | [Apply](https://jobs.ashbyhq.com/delinea/9e838678-126c-4e79-b2e8-e637d2329900) | Dec 1 |
 | **Anthesis Group** | Junior Consultant (Fixed-Term) | Manila, Philippines | [Apply](https://anthesisgroup.pinpointhq.com/en/postings/16daaa91-9392-4de7-b19d-23a4922eee79) | Dec 1 |
@@ -94,16 +95,15 @@ company's own application page. The data refreshes once a day.
 | **Palmetto** | Tech Support Specialist I (Spanish Bilingual) | Remote - Philippines | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5492143008) | Nov 25 |
 | **Expeditors** | Tax Compliance Associate | Paranaque, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000163603609) | Nov 25 |
 | **Reolink** | Technical Support Representative | The Orient Square, F. Ortigas Jr. Rd, Ortigas Center, Pasig, 1600 Metro Manila, Philippines | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4520146009) | Nov 25 |
-| **First Circle** | HR Operations Intern | Taguig, Philippines | [Apply](https://apply.workable.com/j/EB682F5CA2) | Nov 25 |
 | **Reolink** | Technical Support Representative | The Orient Square, F. Ortigas Jr. Rd, Ortigas Center, Pasig, 1600 Metro Manila, Philippines | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4520144009) | Nov 25 |
 | **HelloFresh** | Junior Analytics Engineer | Manila, Manila, Philippines | [Apply](https://careers.hellofresh.com/global/en/job/8413409?gh_jid=8413409) | Nov 24 |
 | **Hitachi Solutions** | Jr. Billing Analyst (1 year fixed-term) | Taguig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/HitachiSolutions/744000163386509) | Nov 24 |
 | **BillEase** | Customer Service Representative | Manila, Metro Manila, Philippines | [Apply](https://www.careers-page.com/billease/job/W399545W) | Nov 24 |
-| **Esquire Financing** | Direct Sales Associate | Davao City, Davao del Sur, Philippines | [Apply](https://www.careers-page.com/esquire/job/V677Y7WR) | Nov 24 |
+| **Esquire Financing** | Direct Sales Associate (Davao) | Davao City, Davao del Sur, Philippines | [Apply](https://www.careers-page.com/esquire/job/V677Y7WR) | Nov 24 |
 | **First Circle** | Finance Associate (Tax Compliance and Payroll) | Taguig, Philippines | [Apply](https://apply.workable.com/j/BC2F4F2B49) | Nov 24 |
 | **Esquire Financing** | Collections Associate (Early Stage) | Taguig, Metro Manila, Philippines | [Apply](https://www.careers-page.com/esquire/job/7X77W595) | Nov 24 |
 | **Esquire Financing** | Collections Associate (Negative Bucket) | Taguig, Metro Manila, Philippines | [Apply](https://www.careers-page.com/esquire/job/8XRR75WR) | Nov 24 |
-| **Esquire Financing** | Direct Sales Associate | Cebu City, Cebu, Philippines | [Apply](https://www.careers-page.com/esquire/job/V677Y76R) | Nov 24 |
+| **Esquire Financing** | Direct Sales Associate (Cebu) | Cebu City, Cebu, Philippines | [Apply](https://www.careers-page.com/esquire/job/V677Y76R) | Nov 24 |
 | **Kasa** | Leasing Sales Agent (International - Philippines) | Remote (Philippines) | [Apply](https://job-boards.greenhouse.io/kasa/jobs/8209171003) | Nov 23 |
 | **Lalamove** | Driver Operations Associate - Driver Assistance | Quezon City, Metro Manila | [Apply](https://jobs.lever.co/lalamove/bf44f80e-f99f-4eef-a3e7-a33d8b759984) | Nov 23 |
 | **Lalamove** | Driver Operations Associate (Offline Presence) | Angeles, Pampanga | [Apply](https://jobs.lever.co/lalamove/ff987dbc-f85a-40b8-a1b1-1cb7cd1f809a) | Nov 23 |
@@ -147,11 +147,6 @@ company's own application page. The data refreshes once a day.
 | **Analog Devices** | Engineer Student Intern | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Engineer-Student-Intern_R268314) | Nov 12 |
 | **RELX** | Accounts P/R Coordinator I | Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Accounts-P-R-Coordinator-I_R120440) | Nov 12 |
 | **Analog Devices** | Associate Specialist, New Product Logistics | Philippines, Cavite (jp) | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Associate-Specialist--New-Product-Logistics_R266942) | Nov 12 |
-| **Concentrix** | Specialist I, Governance, Risk and Compliance (TCF) | PHL Mandaluyong City - Megamall | [Apply](https://cnx.wd1.myworkdayjobs.com/en-US/external_global/job/PHL-Mandaluyong-City---Megamall/Specialist-I--Governance--Risk-and-Compliance--TCF-_R1763372) | Nov 11 |
-| **General Motors** | Travel & Expense Audit Intern | Taguig City, National Capital Region (Manila), Philippines | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Taguig-City-National-Capital-Region-Manila-Philippines/Travel---Expense-Audit-Intern_JR-202623727) | Nov 11 |
-| **Manulife** | Compliance Associate - GA & OA | Quezon City | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Quezon-City/Compliance-Associate---GA---OA_JR26091307-1) | Nov 11 |
-| **Wells Fargo** | Customer Service Representative (Spanish Bilingual) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Customer-Service-Representative--Spanish-Bilingual-_R-586477) | Nov 11 |
-| **Angkas** | Biker Marketing Associate - Laguna | Biñan, Philippines | [Apply](https://apply.workable.com/j/95E72C6A59) | Nov 11 |
 
 ---
 
