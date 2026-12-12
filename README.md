@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,439 active listings from 327 companies** · updated 2026-12-11 11:14 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,434 active listings from 327 companies** · updated 2026-12-12 11:34 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -141,12 +141,6 @@ company's own application page. The data refreshes once a day.
 | **Unisys** | Civil Registry Associate | Baguio City, Philippines | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Baguio-City-Philippines/Civil-Registry-Associate_REQ577075) | Nov 13 |
 | **Wells Fargo** | Associate Customer Service Representative - Fresh Graduates (Pampanga Job Fair) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Fresh-Graduates--Pampanga-Job-Fair-_R-587309-1) | Nov 13 |
 | **Wells Fargo** | Associate Fraud & Claims Operations Representative (Pampanga Job Fair) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative--Pampanga-Job-Fair-_R-587310) | Nov 13 |
-| **AECOM** | Executive Assistant I, Corporate Services | Taguig City, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000161240289) | Nov 12 |
-| **Analog Devices** | Associate Engineer, Reliability Hardware and System Engineering (Burn-in Engineering) | Philippines, Cavite (jp) | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Associate-Engineer--Reliability-Hardware-and-System-Engineering--Burn-in-Engineering-_R268716) | Nov 12 |
-| **RELX** | Legal Editor I | Philippines | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Iloilo/Legal-Editor-I_R120444-1) | Nov 12 |
-| **Analog Devices** | Engineer Student Intern | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Engineer-Student-Intern_R268314) | Nov 12 |
-| **RELX** | Accounts P/R Coordinator I | Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Accounts-P-R-Coordinator-I_R120440) | Nov 12 |
-| **Analog Devices** | Associate Specialist, New Product Logistics | Philippines, Cavite (jp) | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Associate-Specialist--New-Product-Logistics_R266942) | Nov 12 |
 
 ---
 
