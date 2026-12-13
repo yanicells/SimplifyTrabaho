@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-12T11:34:42.731Z",
+  "updatedAt": "2026-12-13T09:20:18.908Z",
   "listings": [
     {
       "id": "16e8a85575e0",
@@ -219779,8 +219779,8 @@
       "employmentType": "part-time",
       "salary": null,
       "datePosted": "2026-10-21T07:43:28.918Z",
-      "dateUpdated": "2026-10-22T00:17:41.314Z",
-      "active": true
+      "dateUpdated": "2026-12-13T09:20:18.908Z",
+      "active": false
     },
     {
       "id": "205b485a1527",
@@ -250706,7 +250706,7 @@
     {
       "id": "cb59a46110ae",
       "company": "Hunt St",
-      "title": "Admin Assistant (001-0529)",
+      "title": "Admin Assistant CG (001-0529)",
       "locations": [
         "Philippines"
       ],
@@ -250723,7 +250723,7 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-11T00:00:00.000Z",
-      "dateUpdated": "2026-12-11T11:14:26.741Z",
+      "dateUpdated": "2026-12-13T09:20:18.908Z",
       "active": true
     },
     {
@@ -327354,6 +327354,29 @@
       "datePosted": "2026-07-06T14:19:26.364Z",
       "dateUpdated": "2026-11-11T01:34:13.508Z",
       "active": false
+    },
+    {
+      "id": "cc52a371cbe3",
+      "company": "Magic",
+      "title": "Pre-Litigation Case Assistant - Freelance, Remote",
+      "locations": [
+        "Taguig City, Metro Manila, Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "other",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://magic.pinpointhq.com/en/postings/4aa0728e-f913-41a7-bb9d-62c8b4154a3c",
+      "source": "pinpoint",
+      "employmentType": "full-time",
+      "salary": "$7.00 / hour",
+      "datePosted": "2026-12-13T09:20:18.908Z",
+      "dateUpdated": "2026-12-13T09:20:18.908Z",
+      "active": true
     },
     {
       "id": "79a66cc5d5d4",

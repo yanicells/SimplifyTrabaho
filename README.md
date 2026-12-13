@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,434 active listings from 327 companies** · updated 2026-12-12 11:34 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,434 active listings from 327 companies** · updated 2026-12-13 09:20 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -131,16 +131,6 @@ company's own application page. The data refreshes once a day.
 | **Mondelez International** | My Pay Advisor UK & I - Fixed-Term | Manila, Philippines | [Apply](https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Manila-Philippines/My-Pay-Advisor-UK---I---Fixed-Term_R-182062) | Nov 14 |
 | **RELX** | Accounting Analyst I | Manila | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Accounting-Analyst-I_R120604) | Nov 14 |
 | **Fresh Prints** | Product Development Associate (Fashion Designer) | The Philippines (Remote) | [Apply](https://job-boards.greenhouse.io/freshprints/jobs/6261089004) | Nov 13 |
-| **Analog Devices** | Associate Engineer, Equipment Engineering | Philippines, Cavite, GTC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Engineer--Equipment-Engineering_R268449) | Nov 13 |
-| **Concentrix** | Facilities Associate-1 | PHL Quezon City - Tera Tower 20th Floor | [Apply](https://cnx.wd1.myworkdayjobs.com/en-US/external_global/job/PHL-Quezon-City---Tera-Tower-20th-Floor/Facilities-Associate-1_R1776209) | Nov 13 |
-| **EastWest Bank** | Account Associate (Alabang) | Muntinlupa City, Metro Manila, Philippines | [Apply](https://www.careers-page.com/eastwest-bank/job/7X7V3YY3) | Nov 13 |
-| **Johnson & Johnson** | Associate Finance Manager | Taguig, National Capital Region (Manila), Philippines | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Taguig-National-Capital-Region-Manila-Philippines/Associate-Finance-Manager_R-108554) | Nov 13 |
-| **TSYS** | Finance Associate - Contractor | QUEZON CITY, PHILIPPINES | [Apply](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/QUEZON-CITY--PHILIPPINES/Finance-Associate---Contractor_R0077839) | Nov 13 |
-| **Unisys** | Civil Registry Associate | Philippines | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/PSA-Mamburao/Civil-Registry-Associate_REQ577073) | Nov 13 |
-| **Wells Fargo** | Associate Customer Service Representative (Pampanga Job Fair) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Associate-Customer-Service-Representative--Pampanga-Job-Fair-_R-587303) | Nov 13 |
-| **Unisys** | Civil Registry Associate | Baguio City, Philippines | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Baguio-City-Philippines/Civil-Registry-Associate_REQ577075) | Nov 13 |
-| **Wells Fargo** | Associate Customer Service Representative - Fresh Graduates (Pampanga Job Fair) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Fresh-Graduates--Pampanga-Job-Fair-_R-587309-1) | Nov 13 |
-| **Wells Fargo** | Associate Fraud & Claims Operations Representative (Pampanga Job Fair) | Taguig City, Philippines | [Apply](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative--Pampanga-Job-Fair-_R-587310) | Nov 13 |
 
 ---
 
