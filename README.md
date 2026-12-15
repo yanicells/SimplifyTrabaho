@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,414 active listings from 327 companies** · updated 2026-12-14 09:44 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,394 active listings from 327 companies** · updated 2026-12-15 15:50 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,11 +27,15 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10040825) | Dec 15 |
+| **Lalamove** | Customer Service Associate (Cebuano-speaker) | Parañaque, Metro Manila | [Apply](https://jobs.lever.co/lalamove/689ee57b-0278-44f1-a78d-22e26c2c84c7) | Dec 15 |
+| **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167087509) | Dec 15 |
+| **SGS** | Admin Clerk, Geochem (w/ experience in data entry, HR profiling experience) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167073519) | Dec 15 |
+| **Genpact** | Associate - F&A - I2C 5A | 1901-G-Php: Vector 2, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Vector-2-Alabang-Philippines/Associate---F-A---I2C-5A_JR10033196) | Dec 15 |
+| **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167087469) | Dec 15 |
+| **SGS** | Data Analyst \| Data Entry (experience in Database software is advantage) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167069040) | Dec 15 |
+| **SGS** | Data Analyst/Admin Clerk (exp. with HR Profiling, sales, data entry or invoicing) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167053199) | Dec 15 |
 | **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: Cyberpob, Quezon, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Cyberpob-Quezon-Philippines/Associate---Customer-Care---Blended-5A_JR10038609) | Dec 14 |
-| **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000166865909) | Dec 14 |
-| **SGS** | Data Analyst/Admin Clerk (exp. with HR Profiling/Recruitment, sales, data entry or invoicing) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000166835225) | Dec 14 |
-| **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000166865779) | Dec 14 |
-| **SGS** | Admin Clerk, Geochem (w/ experience in data entry, Recruitment / HR profiling experience) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000166835079) | Dec 14 |
 | **Pilmico** | Software Engineer Intern | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000166865679) | Dec 14 |
 | **IKEA Philippines** | Cashier | Mandaue, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000166583809) | Dec 11 |
 | **EastWest Bank** | Safety and Security Systems Associate | Makati City, Metro Manila, Philippines | [Apply](https://www.careers-page.com/eastwest-bank/job/RYV8V43X) | Dec 10 |
@@ -44,7 +48,6 @@ company's own application page. The data refreshes once a day.
 | **AFRY** | New Graduate Site Documentary Controller | Negros Occidental, Philippines | [Apply](https://jobs.smartrecruiters.com/AFRY/744000166240641) | Dec 9 |
 | **AECOM** | Executive Assistant I, Corporate Services | City of Taguig, BONIFACIO STOPOVER, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166207149) | Dec 9 |
 | **Bosch** | Internship for Batch 2027 (Open for Voluntary Internships) | Taguig, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166154499) | Dec 9 |
-| **Fresh Prints** | Accounts Payable Associate | Philippines (Remote) | [Apply](https://job-boards.greenhouse.io/freshprints/jobs/6284929004) | Dec 9 |
 | **Jollibee Foods Corporation** | Management Trainee - San Pascual, Batangas | San Pascual, Batangas, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/V67XR546) | Dec 9 |
 | **SGS** | Junior Data & Automation Engineer | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000166084349) | Dec 9 |
 | **First Circle** | Founder Associate | Manila, Philippines | [Apply](https://apply.workable.com/j/0C2CFA621D) | Dec 9 |
@@ -56,7 +59,7 @@ company's own application page. The data refreshes once a day.
 | **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Blended-5A_JR10029189) | Dec 8 |
 | **IKEA Philippines** | Cashier (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000165912174) | Dec 8 |
 | **Palmetto** | Associate TA Partner | Remote - Philippines | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5502962008) | Dec 7 |
-| **Workstream** | Business Outreach Associate | Manila, Philippines | [Apply](https://job-boards.greenhouse.io/workstream/jobs/6281617004) | Dec 7 |
+| **Workstream** | Business Outreach Associate | Manila, Philippines | [Apply](https://careers.workstream.us/?gh_jid=6281617004) | Dec 7 |
 | **Aprio** | Aprio PH - Accounting Associate (Technology) - Clark | Clark, Pampanga | [Apply](https://jobs.lever.co/Aprio/ea13afbc-4297-492d-b45c-168887fd6cb3) | Dec 7 |
 | **Genpact** | Associate - Insurance Broker 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Insurance-Broker-5A_JR10036772) | Dec 7 |
 | **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10036602) | Dec 7 |
@@ -66,17 +69,14 @@ company's own application page. The data refreshes once a day.
 | **Angkas** | Jr. Software Engineer (Flutter) | Makati, Philippines | [Apply](https://apply.workable.com/j/F3B4B8E40D) | Dec 3 |
 | **Genpact** | Associate - BCM - Core Ops 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---BCM---Core-Ops-5A_JR10032746) | Dec 7 |
 | **Genpact** | Associate - Customer Care - Collections 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Collections-5A_JR10034217) | Dec 7 |
-| **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10035819) | Dec 7 |
 | **airSlate** | Junior Partner CSM | Philippines | [Apply](https://jobs.lever.co/airslate/ae01d31e-0c16-46d9-8df7-1f3b50dbb603) | Dec 2 |
 | **Egis** | Junior ATM Analyst | Pasig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) | Dec 2 |
-| **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: G/F 5132 Bld, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Associate---Customer-Care---Blended-5A_JR10031496) | Dec 7 |
 | **Lone Wolf Technologies** | Associate Technical Writer | Manila, Philippines | [Apply](https://jobs.lever.co/lwolf/9b0e5e27-095f-444a-947b-694a8dcd61f4) | Dec 1 |
 | **Delinea** | Advanced Support Engineer I | Home Office (Philippines) | [Apply](https://jobs.ashbyhq.com/delinea/9e838678-126c-4e79-b2e8-e637d2329900) | Dec 1 |
 | **Anthesis Group** | Junior Consultant (Fixed-Term) | Manila, Philippines | [Apply](https://anthesisgroup.pinpointhq.com/en/postings/16daaa91-9392-4de7-b19d-23a4922eee79) | Dec 1 |
 | **Jollibee Foods Corporation** | Management Trainee - Lipa, Batangas | Lipa City, Batangas, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/Y674V3Y5) | Dec 1 |
 | **IKEA Philippines** | Sales Associate (Part-Time), IKEA Pasay City | Pasay City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164487069) | Dec 1 |
 | **Jollibee Foods Corporation** | Management Trainee - Divisoria, Manila | Manila, Metro Manila, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/W39YX676) | Dec 1 |
-| **SGS** | Data Analyst (SAP Data Entry/xls/Excel Macros background) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000164416669) | Nov 30 |
 | **Dialpad** | Sales Account Executive I, SB | Pasig City, Metro Manila, Philippines | [Apply](https://job-boards.greenhouse.io/dialpad/jobs/8944885002) | Nov 30 |
 | **Anthesis Group** | Junior Consultant - Fixed Term | Manila, Philippines | [Apply](https://anthesisgroup.pinpointhq.com/en/postings/3fe888d4-a1e9-41da-a8cf-d8490970be4e) | Nov 28 |
 | **MR DIY Philippines** | Store Cashier - Gen Luna Arcade Siargao (GLAS) | General Luna, Surigao del Norte, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/W399R399) | Nov 28 |
@@ -114,13 +114,6 @@ company's own application page. The data refreshes once a day.
 | **Jollibee Foods Corporation** | Management Trainee - Tigaon, Camarines Sur | Tigaon, Camarines Sur, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/X978W5XR) | Nov 20 |
 | **Western Digital** | Intern - Manufacturing Engineer | Biñan City, LAGUNA, Philippines | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162620259) | Nov 19 |
 | **Western Digital** | Intern - Data Analytics | Biñan City, LAGUNA, Philippines | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) | Nov 19 |
-| **General Motors** | Finance & Accounting Intern | Taguig City, National Capital Region (Manila), Philippines | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Taguig-City-National-Capital-Region-Manila-Philippines/Finance---Accounting-Intern_JR-202623988) | Nov 15 |
-| **IQVIA** | Client Services Rep 1 - Logistic Planner | Taguig City, Philippines | [Apply](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Taguig-City-Philippines/Client-Services-Rep-1---Logistic-Planner_R1579638) | Nov 15 |
-| **Johnson & Johnson** | Accountant 1, Global Intercompany | Taguig, National Capital Region (Manila), Philippines | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Taguig-National-Capital-Region-Manila-Philippines/Accountant-1--Global-Intercompany_R-109257) | Nov 15 |
-| **Jollibee Foods Corporation** | Management Trainee - Greenmeadows, Quezon City | Quezon City, Metro Manila, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/6386W6V5) | Nov 15 |
-| **S&P Global** | Associate Commercial Manager | Metro Manila, PH | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Metro-Manila-PH/Associate-Commercial-Manager_332777-1) | Nov 15 |
-| **IQVIA** | Client Services Rep 1 - FCR (Evergreen) | Taguig City, Philippines | [Apply](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Taguig-City-Philippines/Client-Services-Rep-1---FCR--Evergreen-_R1579645) | Nov 15 |
-| **Jollibee Foods Corporation** | Management Trainee - Mangatarem, Pangasinan | Mangatarem, Pangasinan, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/8XR5Y53V) | Nov 15 |
 
 ---
 
