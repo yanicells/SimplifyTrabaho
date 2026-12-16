@@ -1,14 +1,14 @@
 {
   "version": 1,
   "deadSlugStreaks": {
-    "ashby:va4u": 49,
-    "workable:staff4me": 26,
-    "ashby:cygnify": 17,
-    "ashby:cursor": 15,
-    "greenhouse:apolloio": 13,
-    "greenhouse:auctane": 11,
-    "greenhouse:extenteam": 3,
-    "lever:1840&Company": 2
+    "ashby:va4u": 50,
+    "workable:staff4me": 27,
+    "ashby:cygnify": 18,
+    "ashby:cursor": 16,
+    "greenhouse:apolloio": 14,
+    "greenhouse:auctane": 12,
+    "greenhouse:extenteam": 4,
+    "lever:1840&Company": 3
   },
   "blocked": {
     "workday:telusinternational.wd3/External": "2026-07-29: robots.txt returned HTTP 403 — treating as a block (§17.1.1)",
@@ -43,6 +43,7 @@
     "workday:iqvia.wd1/IQVIA": "2026-12-12: robots.txt returned HTTP 429 — treating as a block (§17.1.1)",
     "workday:issgovernance.wd1/ISScareers": "2026-12-13: robots.txt returned HTTP 429 — treating as a block (§17.1.1)",
     "workday:jll.wd1/jllcareers": "2026-12-14: robots.txt returned HTTP 429 — treating as a block (§17.1.1)",
-    "workday:jj.wd5/JJ": "2026-12-15: robots.txt returned HTTP 429 — treating as a block (§17.1.1)"
+    "workday:jj.wd5/JJ": "2026-12-15: robots.txt returned HTTP 429 — treating as a block (§17.1.1)",
+    "workday:kone.wd3/Careers": "2026-12-16: robots.txt returned HTTP 429 — treating as a block (§17.1.1)"
   }
 }

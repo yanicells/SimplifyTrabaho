@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,394 active listings from 327 companies** · updated 2026-12-15 15:50 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,382 active listings from 327 companies** · updated 2026-12-16 09:39 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,6 +27,7 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **Netskope** | Information Technology Trainee | Taguig, Taguig, Philippines | [Apply](https://www.netskope.com/company/careers/open-positions/?gh_jid=8487386) | Dec 16 |
 | **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10040825) | Dec 15 |
 | **Lalamove** | Customer Service Associate (Cebuano-speaker) | Parañaque, Metro Manila | [Apply](https://jobs.lever.co/lalamove/689ee57b-0278-44f1-a78d-22e26c2c84c7) | Dec 15 |
 | **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167087509) | Dec 15 |
@@ -78,11 +79,10 @@ company's own application page. The data refreshes once a day.
 | **IKEA Philippines** | Sales Associate (Part-Time), IKEA Pasay City | Pasay City, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164487069) | Dec 1 |
 | **Jollibee Foods Corporation** | Management Trainee - Divisoria, Manila | Manila, Metro Manila, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/W39YX676) | Dec 1 |
 | **Dialpad** | Sales Account Executive I, SB | Pasig City, Metro Manila, Philippines | [Apply](https://job-boards.greenhouse.io/dialpad/jobs/8944885002) | Nov 30 |
-| **Anthesis Group** | Junior Consultant - Fixed Term | Manila, Philippines | [Apply](https://anthesisgroup.pinpointhq.com/en/postings/3fe888d4-a1e9-41da-a8cf-d8490970be4e) | Nov 28 |
-| **MR DIY Philippines** | Store Cashier - Gen Luna Arcade Siargao (GLAS) | General Luna, Surigao del Norte, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/W399R399) | Nov 28 |
 | **Anthesis Group** | Junior Consultant- (Fixed Term) | Manila, Philippines | [Apply](https://anthesisgroup.pinpointhq.com/en/postings/5e3bade7-fcda-4edb-b790-e9b9db1a3625) | Nov 28 |
-| **MR DIY Philippines** | Store Cashier - Ocampo Camarines Sur | Ocampo, Camarines Sur, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/3W77YR8W) | Nov 28 |
+| **MR DIY Philippines** | Store Cashier - Gen Luna Arcade Siargao (GLAS) | General Luna, Surigao del Norte, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/W399R399) | Nov 28 |
 | **Anthesis Group** | Junior Consultant (Fixed-Term) | Manila, Philippines | [Apply](https://anthesisgroup.pinpointhq.com/en/postings/2c482a11-38c2-4e4f-b321-8248a5bd0ac0) | Nov 28 |
+| **MR DIY Philippines** | Store Cashier - Ocampo Camarines Sur | Ocampo, Camarines Sur, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/3W77YR8W) | Nov 28 |
 | **MR DIY Philippines** | Store Cashier - Guimba Nueva Ecija Arcade (GNEA) | Guimba, Nueva Ecija, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/V6779658) | Nov 28 |
 | **Lalamove** | Driver Operations Associate - Onboarding | Parañaque, Metro Manila | [Apply](https://jobs.lever.co/lalamove/1be73eed-0f0f-444d-a465-d62dbe19a7d5) | Nov 27 |
 | **Cygnific** | Junior ICT Support Officer | Makati, Philippines | [Apply](https://cygnific26.recruitee.com/o/junior-ict-support-officer) | Nov 27 |
