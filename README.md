@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,368 active listings from 327 companies** · updated 2026-12-17 01:57 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,367 active listings from 327 companies** · updated 2026-12-18 01:05 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,9 +27,13 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **Bosch** | Internship for Batch 2027 (Open for Voluntary Internships) | Taguig, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167622126) | Dec 17 |
+| **AECOM** | Administrative Assistant I, Corporate Services | City of Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167620800) | Dec 17 |
 | **Esquire Financing** | Treasury Associate | Taguig, Metro Manila, Philippines | [Apply](https://www.careers-page.com/esquire/job/X97VXY6Y) | Dec 17 |
 | **Spiralyze** | Project Manager (Early Career \| Open to Fresh Grads) | Manila, Remote (Philippines) | [Apply](https://spiralyze.pinpointhq.com/en/postings/73a74a3b-ef7a-4fc1-b45c-b93018a76f2a) | Dec 17 |
 | **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167539079) | Dec 17 |
+| **Bosch** | Customer Service Associate (Mobility Services) | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167621519) | Dec 17 |
+| **AECOM** | Executive Assistant I, Corporate Services | City of Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167620659) | Dec 17 |
 | **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167539029) | Dec 17 |
 | **Pilmico** | Software Engineer Intern | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167538889) | Dec 17 |
 | **Netskope** | Information Technology Trainee | Taguig, Taguig, Philippines | [Apply](https://www.netskope.com/company/careers/open-positions/?gh_jid=8487386) | Dec 16 |
@@ -38,7 +42,6 @@ company's own application page. The data refreshes once a day.
 | **SGS** | Admin Clerk, Geochem (w/ experience in data entry, HR profiling experience) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167073519) | Dec 15 |
 | **Genpact** | Associate - F&A - I2C 5A | 1901-G-Php: Vector 2, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Vector-2-Alabang-Philippines/Associate---F-A---I2C-5A_JR10033196) | Dec 15 |
 | **SGS** | Data Analyst \| Data Entry (experience in Database software is advantage) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167069040) | Dec 15 |
-| **SGS** | Data Analyst/Admin Clerk (exp. with HR Profiling, sales, data entry or invoicing) | Alabang, Muntinlupa, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167053199) | Dec 15 |
 | **Genpact** | Associate - Customer Care - Blended 5A | 1901-G-Php: Cyberpob, Quezon, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Cyberpob-Quezon-Philippines/Associate---Customer-Care---Blended-5A_JR10038609) | Dec 14 |
 | **IKEA Philippines** | Cashier | Mandaue, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000166583809) | Dec 11 |
 | **EastWest Bank** | Safety and Security Systems Associate | Makati City, Metro Manila, Philippines | [Apply](https://www.careers-page.com/eastwest-bank/job/RYV8V43X) | Dec 10 |
@@ -50,12 +53,10 @@ company's own application page. The data refreshes once a day.
 | **MR DIY Philippines** | Store Cashier - Gaisano Main Bacolod | Bacolod, Negros Occidental, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/7X78Y3RX) | Dec 10 |
 | **AFRY** | New Graduate Site Documentary Controller | Negros Occidental, Philippines | [Apply](https://jobs.smartrecruiters.com/AFRY/744000166240641) | Dec 9 |
 | **AECOM** | Executive Assistant I, Corporate Services | City of Taguig, BONIFACIO STOPOVER, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166207149) | Dec 9 |
-| **Bosch** | Internship for Batch 2027 (Open for Voluntary Internships) | Taguig, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166154499) | Dec 9 |
+| **Bosch** | Mandarin Customer Service Associate - Level 1 | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166145214) | Dec 9 |
 | **Jollibee Foods Corporation** | Management Trainee - San Pascual, Batangas | San Pascual, Batangas, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/V67XR546) | Dec 9 |
-| **SGS** | Junior Data & Automation Engineer | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000166084349) | Dec 9 |
 | **First Circle** | Founder Associate | Manila, Philippines | [Apply](https://apply.workable.com/j/0C2CFA621D) | Dec 9 |
 | **MR DIY Philippines** | Store Cashier - Sta. Elena Cam. Norte Arcade (SECN) | Santa Elena, Camarines Norte, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/Y679VY8V) | Dec 10 |
-| **Bosch** | Mandarin Customer Service Associate - Level 1 | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166145214) | Dec 9 |
 | **MR DIY Philippines** | Store Cashier - Mainit Surigao del Norte FS (ZMNS) | Mainit, Surigao del Norte, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/7X78Y955) | Dec 10 |
 | **MR DIY Philippines** | Store Cashier - Georgetown Calamba Arcade (GTCA) | Calamba, Laguna, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/93V89W96) | Dec 10 |
 | **Esquire Financing** | Application Associate | Taguig, Metro Manila, Philippines | [Apply](https://www.careers-page.com/esquire/job/V67XX5XR) | Dec 8 |
