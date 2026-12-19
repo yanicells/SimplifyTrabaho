@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,367 active listings from 327 companies** · updated 2026-12-18 01:05 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,371 active listings from 327 companies** · updated 2026-12-19 00:57 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,14 +27,16 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
-| **Bosch** | Internship for Batch 2027 (Open for Voluntary Internships) | Taguig, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167622126) | Dec 17 |
+| **Jollibee Foods Corporation** | Management Trainee - Deparo, Caloocan | Caloocan, Metro Manila, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/L773Y493) | Dec 19 |
+| **SGS** | Data Analyst (with experience in Sales, data entry) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167801739) | Dec 18 |
+| **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167795829) | Dec 18 |
+| **Cygnific** | Junior ICT Support (Contract Based) | Makati, Philippines | [Apply](https://cygnific26.recruitee.com/o/junior-ict-support-contract-based) | Dec 18 |
 | **AECOM** | Administrative Assistant I, Corporate Services | City of Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167620800) | Dec 17 |
+| **Bosch** | Customer Service Associate (Mobility Services) | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167621519) | Dec 17 |
 | **Esquire Financing** | Treasury Associate | Taguig, Metro Manila, Philippines | [Apply](https://www.careers-page.com/esquire/job/X97VXY6Y) | Dec 17 |
 | **Spiralyze** | Project Manager (Early Career \| Open to Fresh Grads) | Manila, Remote (Philippines) | [Apply](https://spiralyze.pinpointhq.com/en/postings/73a74a3b-ef7a-4fc1-b45c-b93018a76f2a) | Dec 17 |
-| **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167539079) | Dec 17 |
-| **Bosch** | Customer Service Associate (Mobility Services) | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167621519) | Dec 17 |
-| **AECOM** | Executive Assistant I, Corporate Services | City of Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167620659) | Dec 17 |
 | **Pilmico** | HR Intern - Talent Engagement (Makati-based) | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167539029) | Dec 17 |
+| **AECOM** | Executive Assistant I, Corporate Services | City of Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167620659) | Dec 17 |
 | **Pilmico** | Software Engineer Intern | Makati, Metro Manila, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167538889) | Dec 17 |
 | **Netskope** | Information Technology Trainee | Taguig, Taguig, Philippines | [Apply](https://www.netskope.com/company/careers/open-positions/?gh_jid=8487386) | Dec 16 |
 | **Genpact** | Associate - Customer Care - Voice 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Voice-5A_JR10040825) | Dec 15 |
