@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,371 active listings from 327 companies** · updated 2026-12-19 00:57 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,366 active listings from 327 companies** · updated 2026-12-20 00:15 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -117,8 +117,6 @@ company's own application page. The data refreshes once a day.
 | **Bosch** | Customer Service Associate (German Automotive Account) - Level 1 I Urgent Hiring! | Tauig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162624309) | Nov 20 |
 | **Jollibee Foods Corporation** | Management Trainee - Moonwalk, Parañaque | Parañaque, Metro Manila, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/RYW9365X) | Nov 20 |
 | **Jollibee Foods Corporation** | Management Trainee - Tigaon, Camarines Sur | Tigaon, Camarines Sur, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/X978W5XR) | Nov 20 |
-| **Western Digital** | Intern - Manufacturing Engineer | Biñan City, LAGUNA, Philippines | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162620259) | Nov 19 |
-| **Western Digital** | Intern - Data Analytics | Biñan City, LAGUNA, Philippines | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) | Nov 19 |
 
 ---
 
