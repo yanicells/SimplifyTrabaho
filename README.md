@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,366 active listings from 327 companies** · updated 2026-12-20 00:15 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,359 active listings from 327 companies** · updated 2026-12-21 00:49 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,6 +27,7 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **Genpact** | QUEZON CITY- DIGITAL MARKETING SALES CUSTOMER SERVICE REPRESENTATIVE | Quezon City JP | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/Quezon-City-JP/QUEZON-CITY--DIGITAL-MARKETING-SALES-CUSTOMER-SERVICE-REPRESENTATIVE_JR10041785) | Dec 21 |
 | **Jollibee Foods Corporation** | Management Trainee - Deparo, Caloocan | Caloocan, Metro Manila, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/L773Y493) | Dec 19 |
 | **SGS** | Data Analyst (with experience in Sales, data entry) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167801739) | Dec 18 |
 | **Pilmico** | Production Associate | Cagayan De Oro City, Northern Mindanao, Philippines | [Apply](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167795829) | Dec 18 |
@@ -74,7 +75,6 @@ company's own application page. The data refreshes once a day.
 | **IKEA Philippines** | Sales Associate (Part-Time) | Mandaue City, CEBU, Philippines | [Apply](https://jobs.smartrecruiters.com/IkanoRetail/744000164965709) | Dec 3 |
 | **Angkas** | Jr. Software Engineer (Flutter) | Makati, Philippines | [Apply](https://apply.workable.com/j/F3B4B8E40D) | Dec 3 |
 | **Genpact** | Associate - BCM - Core Ops 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---BCM---Core-Ops-5A_JR10032746) | Dec 7 |
-| **Genpact** | Associate - Customer Care - Collections 5A | 1901-G-Php: Ihub, Alabang, Philippines | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Associate---Customer-Care---Collections-5A_JR10034217) | Dec 7 |
 | **airSlate** | Junior Partner CSM | Philippines | [Apply](https://jobs.lever.co/airslate/ae01d31e-0c16-46d9-8df7-1f3b50dbb603) | Dec 2 |
 | **Egis** | Junior ATM Analyst | Pasig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) | Dec 2 |
 | **Lone Wolf Technologies** | Associate Technical Writer | Manila, Philippines | [Apply](https://jobs.lever.co/lwolf/9b0e5e27-095f-444a-947b-694a8dcd61f4) | Dec 1 |
@@ -111,12 +111,6 @@ company's own application page. The data refreshes once a day.
 | **Kasa** | Leasing Sales Agent (International - Philippines) | Remote (Philippines) | [Apply](https://job-boards.greenhouse.io/kasa/jobs/8209171003) | Nov 23 |
 | **Lalamove** | Driver Operations Associate - Driver Assistance | Quezon City, Metro Manila | [Apply](https://jobs.lever.co/lalamove/bf44f80e-f99f-4eef-a3e7-a33d8b759984) | Nov 23 |
 | **Jollibee Foods Corporation** | Management Trainee - Labo, Camarines Norte | Labo, Camarines Norte, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/X978XR63) | Nov 21 |
-| **AECOM** | Specialist I, P&T, Payroll (Middle East) | Taguig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000162697059) | Nov 20 |
-| **Accor** | COMMIS I (Hot, Cold, Pastry) | Manila, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/AccorHotel/744000162683959) | Nov 20 |
-| **Jollibee Foods Corporation** | Management Trainee - Petron NLEX Plaridel, Bulacan | Plaridel, Bulacan, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/6386YW7R) | Nov 20 |
-| **Bosch** | Customer Service Associate (German Automotive Account) - Level 1 I Urgent Hiring! | Tauig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162624309) | Nov 20 |
-| **Jollibee Foods Corporation** | Management Trainee - Moonwalk, Parañaque | Parañaque, Metro Manila, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/RYW9365X) | Nov 20 |
-| **Jollibee Foods Corporation** | Management Trainee - Tigaon, Camarines Sur | Tigaon, Camarines Sur, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/X978W5XR) | Nov 20 |
 
 ---
 
