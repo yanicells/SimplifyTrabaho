@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,359 active listings from 327 companies** · updated 2026-12-21 00:49 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,357 active listings from 327 companies** · updated 2026-12-22 02:56 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -27,6 +27,7 @@ company's own application page. The data refreshes once a day.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| **Aprio** | Aprio PH - Associate, Tax (Real Estate) | Clark, Pampanga; Makati City, Metro Manila | [Apply](https://jobs.lever.co/Aprio/d3311033-ca29-4e92-8761-a36096cb4cc7) | Dec 21 |
 | **Genpact** | QUEZON CITY- DIGITAL MARKETING SALES CUSTOMER SERVICE REPRESENTATIVE | Quezon City JP | [Apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/Quezon-City-JP/QUEZON-CITY--DIGITAL-MARKETING-SALES-CUSTOMER-SERVICE-REPRESENTATIVE_JR10041785) | Dec 21 |
 | **Jollibee Foods Corporation** | Management Trainee - Deparo, Caloocan | Caloocan, Metro Manila, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/L773Y493) | Dec 19 |
 | **SGS** | Data Analyst (with experience in Sales, data entry) | Muntinlupa, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/SGS/744000167801739) | Dec 18 |
@@ -56,7 +57,6 @@ company's own application page. The data refreshes once a day.
 | **MR DIY Philippines** | Store Cashier - Gaisano Main Bacolod | Bacolod, Negros Occidental, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/7X78Y3RX) | Dec 10 |
 | **AFRY** | New Graduate Site Documentary Controller | Negros Occidental, Philippines | [Apply](https://jobs.smartrecruiters.com/AFRY/744000166240641) | Dec 9 |
 | **AECOM** | Executive Assistant I, Corporate Services | City of Taguig, BONIFACIO STOPOVER, Philippines | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166207149) | Dec 9 |
-| **Bosch** | Mandarin Customer Service Associate - Level 1 | Taguig, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166145214) | Dec 9 |
 | **Jollibee Foods Corporation** | Management Trainee - San Pascual, Batangas | San Pascual, Batangas, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/V67XR546) | Dec 9 |
 | **First Circle** | Founder Associate | Manila, Philippines | [Apply](https://apply.workable.com/j/0C2CFA621D) | Dec 9 |
 | **MR DIY Philippines** | Store Cashier - Sta. Elena Cam. Norte Arcade (SECN) | Santa Elena, Camarines Norte, Philippines | [Apply](https://www.careers-page.com/mr-diy-philippines/job/Y679VY8V) | Dec 10 |
@@ -110,7 +110,6 @@ company's own application page. The data refreshes once a day.
 | **Esquire Financing** | Direct Sales Associate (Cebu) | Cebu City, Cebu, Philippines | [Apply](https://www.careers-page.com/esquire/job/V677Y76R) | Nov 24 |
 | **Kasa** | Leasing Sales Agent (International - Philippines) | Remote (Philippines) | [Apply](https://job-boards.greenhouse.io/kasa/jobs/8209171003) | Nov 23 |
 | **Lalamove** | Driver Operations Associate - Driver Assistance | Quezon City, Metro Manila | [Apply](https://jobs.lever.co/lalamove/bf44f80e-f99f-4eef-a3e7-a33d8b759984) | Nov 23 |
-| **Jollibee Foods Corporation** | Management Trainee - Labo, Camarines Norte | Labo, Camarines Norte, Philippines | [Apply](https://www.careers-page.com/jollibee-foods-corporation/job/X978XR63) | Nov 21 |
 
 ---
 
