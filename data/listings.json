@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T01:51:05.353Z",
+  "updatedAt": "2026-12-24T02:01:23.062Z",
   "listings": [
     {
       "id": "16e8a85575e0",
@@ -48115,8 +48115,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-11-24T09:34:22.156Z",
-      "dateUpdated": "2026-11-25T04:40:04.701Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "343a259bbad3",
@@ -48138,8 +48138,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-11-24T03:59:17.874Z",
-      "dateUpdated": "2026-11-24T05:40:13.350Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "4daebdfda603",
@@ -52198,6 +52198,29 @@
       "salary": null,
       "datePosted": "2023-08-16T02:41:05.000Z",
       "dateUpdated": "2026-09-27T00:00:17.413Z",
+      "active": true
+    },
+    {
+      "id": "603b44d2e3d7",
+      "company": "AECOM",
+      "title": "Coordinator II, P&T, Time",
+      "locations": [
+        "City of Taguig, BONIFACIO STOPOVER, Philippines"
+      ],
+      "workSetup": "hybrid",
+      "level": "mid",
+      "function": "other",
+      "industry": "it-services",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000168684589",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T07:00:10.165Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
       "active": true
     },
     {
@@ -89154,7 +89177,7 @@
       "company": "Aprio",
       "title": "Aprio PH - Senior Accounting Associate, CAAS, Back Office Solutions",
       "locations": [
-        "Clark, Pampanga"
+        "Makati City, Metro Manila"
       ],
       "workSetup": "hybrid",
       "level": "senior",
@@ -89162,14 +89185,14 @@
       "industry": "accounting",
       "companyType": "direct",
       "metro": [
-        "clark-pampanga"
+        "ncr"
       ],
       "url": "https://jobs.lever.co/Aprio/79b28225-2872-4a3c-90cb-43a4222cda91",
       "source": "lever",
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-11-09T08:19:01.737Z",
-      "dateUpdated": "2026-11-10T03:52:51.869Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
       "active": true
     },
     {
@@ -117784,6 +117807,29 @@
       "active": true
     },
     {
+      "id": "6aa55c11bac5",
+      "company": "Cartrack",
+      "title": "RELATIONSHIP MANAGER (PH)",
+      "locations": [
+        "Makati, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "senior",
+      "function": "sales",
+      "industry": "logistics-tech",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://cartrackasiacareerpage.teamtailor.com/jobs/8938716-relationship-manager-ph",
+      "source": "teamtailor",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-23T08:25:01.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "b7ef5e5535a8",
       "company": "Cartrack",
       "title": "Product Trainer",
@@ -128270,8 +128316,8 @@
       "employmentType": "full-time",
       "salary": "$2.5K – $3K per month",
       "datePosted": "2026-08-07T14:09:59.368Z",
-      "dateUpdated": "2026-10-03T00:48:20.643Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "df055418da6c",
@@ -162971,6 +163017,29 @@
       "active": false
     },
     {
+      "id": "281f39587303",
+      "company": "Delivery Hero",
+      "title": "Specialist, O2C Service Resolution",
+      "locations": [
+        "Taguig, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "unknown",
+      "function": "finance",
+      "industry": "delivery",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168675257",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T03:14:28.968Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "7dbb15c6673d",
       "company": "Delivery Hero",
       "title": "Senior Manager, Finance Operations Transformation ",
@@ -163036,8 +163105,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-17T03:45:23.875Z",
-      "dateUpdated": "2026-12-18T01:05:12.985Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "b43abac437f4",
@@ -169112,6 +169181,29 @@
       "active": true
     },
     {
+      "id": "1c9564cfb9c1",
+      "company": "Dialpad",
+      "title": "Sales Account Executive II, SB",
+      "locations": [
+        "Pasig City, Metro Manila, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "mid",
+      "function": "sales",
+      "industry": "saas",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://job-boards.greenhouse.io/dialpad/jobs/8985669002",
+      "source": "greenhouse",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-23T14:44:09.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "d5521af821dc",
       "company": "Dialpad",
       "title": "Sales Account Executive I, SB",
@@ -169154,8 +169246,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-11-17T19:42:51.000Z",
-      "dateUpdated": "2026-11-18T03:13:53.809Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "5f5a5ca06e4e",
@@ -175939,8 +176031,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-07-06T02:05:52.623Z",
-      "dateUpdated": "2026-09-27T00:00:17.413Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "972ed5918c69",
@@ -180079,8 +180171,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-11-13T08:14:26.000Z",
-      "dateUpdated": "2026-11-26T03:50:09.335Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "f70a4c88d2bf",
@@ -181555,6 +181647,52 @@
       "active": false
     },
     {
+      "id": "524f26e51e46",
+      "company": "Evolution",
+      "title": "Game Presenter / Croupier / Casino Dealer / Gaming Host / Card Dealer/ Customer Service Alternative (Urgent hiring)",
+      "locations": [
+        "Cebu City, Central Visayas, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "unknown",
+      "function": "customer-support",
+      "industry": "gaming",
+      "companyType": "direct",
+      "metro": [
+        "cebu"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Evolution/744000168697545",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T08:51:21.621Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "92ce83917875",
+      "company": "Evolution",
+      "title": "Korean-speaking Game Presenter / Dealer",
+      "locations": [
+        "Cebu City, Central Visayas, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "unknown",
+      "function": "other",
+      "industry": "gaming",
+      "companyType": "direct",
+      "metro": [
+        "cebu"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Evolution/744000168698359",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T08:50:58.329Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "d55293121183",
       "company": "Evolution",
       "title": "Game Presenter / Croupier / Casino Dealer / Gaming Host / Card Dealer/ Customer Service Alternative (Urgent hiring)",
@@ -181574,8 +181712,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-18T06:21:50.917Z",
-      "dateUpdated": "2026-12-19T00:57:31.757Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "13ab7b5783d3",
@@ -181597,8 +181735,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-18T06:21:08.056Z",
-      "dateUpdated": "2026-12-19T00:57:31.757Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "e95827cea484",
@@ -182868,7 +183006,7 @@
     {
       "id": "28253a4ec2a0",
       "company": "Expedock",
-      "title": "Web QA Engineer (Part-time)",
+      "title": "Web QA Engineer",
       "locations": [
         "Philippines"
       ],
@@ -182885,8 +183023,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-10-28T00:48:46.221Z",
-      "dateUpdated": "2026-12-10T10:03:22.845Z",
-      "active": false
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
     },
     {
       "id": "20add8d2d7bb",
@@ -203688,6 +203826,29 @@
       "active": false
     },
     {
+      "id": "5245b4a61df1",
+      "company": "Genpact",
+      "title": "Service Delivery Leader - Customer Care - Voice 3",
+      "locations": [
+        "1901-G-Php: Ihub, Alabang, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "senior",
+      "function": "operations",
+      "industry": "outsourcing",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Ihub-Alabang-Philippines/Service-Delivery-Leader---Customer-Care---Voice-3_JR10042693",
+      "source": "workday",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-24T02:01:23.062Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "49b33c8c9bac",
       "company": "Genpact",
       "title": "Associate - Customer Care - Blended 5A",
@@ -221676,6 +221837,29 @@
       "active": true
     },
     {
+      "id": "9d33bea185db",
+      "company": "GUS Education Philippines",
+      "title": "Procurement Manager",
+      "locations": [
+        "Quezon City, Metro Manila, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "senior",
+      "function": "operations",
+      "industry": "education",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://www.careers-page.com/gus-education-ph/job/3W7V953V",
+      "source": "manatal",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-24T02:01:23.062Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "3807554b5e28",
       "company": "GUS Education Philippines",
       "title": "Business Insights Analyst (Sales)",
@@ -230533,6 +230717,29 @@
       "active": true
     },
     {
+      "id": "b0895b2a0cc6",
+      "company": "HelloFresh",
+      "title": "Customer Care Specialist (Blended) - WFH",
+      "locations": [
+        "Manila, Manila, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "unknown",
+      "function": "customer-support",
+      "industry": "consumer",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://careers.hellofresh.com/global/en/job/8510549?gh_jid=8510549",
+      "source": "greenhouse",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-23T03:47:32.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "71b59acc56a9",
       "company": "HelloFresh",
       "title": " Customer Service Specialist",
@@ -230713,8 +230920,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-12-10T05:51:47.000Z",
-      "dateUpdated": "2026-12-10T10:03:22.845Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "312ca02fb545",
@@ -230874,8 +231081,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-12-02T05:27:34.000Z",
-      "dateUpdated": "2026-12-02T17:06:08.391Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "810339620ff7",
@@ -234905,12 +235112,9 @@
       "company": "Hire Hangar",
       "title": "Growth Marketing Manager - BPO",
       "locations": [
-        "South Africa",
-        "Colombia",
+        "Philippines",
         "Chile",
         "Peru",
-        "Philippines",
-        "Argentina",
         "Ethiopia",
         "Panama",
         "Mexico"
@@ -234928,7 +235132,7 @@
       "employmentType": "full-time",
       "salary": "$3K – $3.5K per month",
       "datePosted": "2026-11-04T18:03:57.233Z",
-      "dateUpdated": "2026-11-05T01:53:02.507Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
       "active": true
     },
     {
@@ -237353,6 +237557,52 @@
       "datePosted": "2026-05-28T20:43:47.883Z",
       "dateUpdated": "2026-07-28T22:50:27.230Z",
       "active": false
+    },
+    {
+      "id": "1e46b2f4527f",
+      "company": "Hire Overseas",
+      "title": "SEO and AI Search Specialist (BBS1011)",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "data",
+      "industry": "staffing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/15B276853A",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "45ced0a27c28",
+      "company": "Hire Overseas",
+      "title": "Performance Marketing Manager (BBS1010)",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "senior",
+      "function": "marketing",
+      "industry": "staffing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/39665DBFC6",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
     },
     {
       "id": "4bb756ab63e9",
@@ -242409,6 +242659,29 @@
       "active": false
     },
     {
+      "id": "6ca876264210",
+      "company": "Hireframe",
+      "title": "Senior Accounting Manager",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "senior",
+      "function": "finance",
+      "industry": "staffing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/2ADBD6E70F",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "1704942fb0d2",
       "company": "Hireframe",
       "title": "Accountant - US Accounting Firm Experience",
@@ -242497,8 +242770,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-11-18T00:00:00.000Z",
-      "dateUpdated": "2026-11-19T02:52:16.752Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "93cf1b200f3b",
@@ -242589,8 +242862,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-11-03T00:00:00.000Z",
-      "dateUpdated": "2026-12-18T01:05:12.985Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "00a6d7153037",
@@ -244707,6 +244980,52 @@
       "datePosted": "2025-10-06T00:00:00.000Z",
       "dateUpdated": "2026-07-27T22:49:41.043Z",
       "active": false
+    },
+    {
+      "id": "7637abf663a1",
+      "company": "HireHawk",
+      "title": "Amazon Marketplace Analyst (Remote) | Philippines",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "other",
+      "industry": "staffing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/E61E95C9AF",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "cdeac7c7469a",
+      "company": "HireHawk",
+      "title": "Dental Virtual Assistant (Remote) | Philippines",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "operations",
+      "industry": "staffing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/D9EE722D8D",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
     },
     {
       "id": "455f8f2606eb",
@@ -254110,8 +254429,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-18T00:00:00.000Z",
-      "dateUpdated": "2026-12-19T00:57:31.757Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "9ca9ed336c42",
@@ -256847,8 +257166,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-10-30T00:00:00.000Z",
-      "dateUpdated": "2026-12-08T07:19:51.695Z",
-      "active": false
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
     },
     {
       "id": "24f9ef1e0556",
@@ -289187,6 +289506,29 @@
       "active": true
     },
     {
+      "id": "5413a0e9ec21",
+      "company": "ISTA Personnel Solutions",
+      "title": "Accounting Associate | Get a 25K Signing Bonus",
+      "locations": [
+        "Mandaluyong City, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "entry",
+      "function": "finance",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://apply.workable.com/j/94FF034038",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "709b124ac6e0",
       "company": "ISTA Personnel Solutions",
       "title": "Customer Service Representative | With 25K Signing Bonus",
@@ -289212,13 +289554,13 @@
     {
       "id": "ecbefeadc97f",
       "company": "ISTA Personnel Solutions",
-      "title": "Data Entry CSR (Healthcare) | with 25K Signing Bonus",
+      "title": "Healthcare CSR | with 25K Signing Bonus",
       "locations": [
         "Mandaluyong City, Philippines"
       ],
       "workSetup": "unknown",
       "level": "entry",
-      "function": "operations",
+      "function": "customer-support",
       "industry": "outsourcing",
       "companyType": "agency",
       "metro": [
@@ -289229,7 +289571,7 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-22T00:00:00.000Z",
-      "dateUpdated": "2026-12-23T01:51:05.353Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
       "active": true
     },
     {
@@ -294475,6 +294817,121 @@
       "datePosted": "2023-09-19T00:00:00.000Z",
       "dateUpdated": "2026-08-14T22:11:36.865Z",
       "active": false
+    },
+    {
+      "id": "ab671736bc0d",
+      "company": "iSupport Worldwide",
+      "title": "ECOMMERCE GROWTH & AI LEAD/ASSOCIATE - AMAZON",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "senior",
+      "function": "data",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/9C8EEB311C",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-24T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "f8b3d40dae8c",
+      "company": "iSupport Worldwide",
+      "title": "ECOMMERCE GROWTH OPERATIONS SPECIALIST, AMAZON",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "operations",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/498B72795E",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-24T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "77945449c601",
+      "company": "iSupport Worldwide",
+      "title": "Sales Support Associate I - Amazon NA",
+      "locations": [
+        "Pasig, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "entry",
+      "function": "sales",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://apply.workable.com/j/78A9237AE8",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "d29273701a4e",
+      "company": "iSupport Worldwide",
+      "title": "Marketing Enablement Manager",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "senior",
+      "function": "marketing",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/D6902839BF",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "e7333c3338bc",
+      "company": "iSupport Worldwide",
+      "title": "Data Coordinator 2",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "data",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/686BA8A888",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
     },
     {
       "id": "14b3611504b5",
@@ -323659,6 +324116,29 @@
       "active": false
     },
     {
+      "id": "0e8b55fdff57",
+      "company": "Lalamove",
+      "title": "Customer Service Team Lead",
+      "locations": [
+        "Parañaque, Metro Manila"
+      ],
+      "workSetup": "onsite",
+      "level": "senior",
+      "function": "customer-support",
+      "industry": "logistics",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://jobs.lever.co/lalamove/f2b34198-9be5-4788-addf-bbc6f2dd9a4f",
+      "source": "lever",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T06:11:11.462Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "01fb4633f47c",
       "company": "Lalamove",
       "title": "Customer Service Associate (Cebuano-speaker)",
@@ -323862,8 +324342,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-10-20T07:03:13.223Z",
-      "dateUpdated": "2026-10-21T00:13:19.826Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "ed3d4b253adb",
@@ -323908,8 +324388,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-10-20T06:36:08.530Z",
-      "dateUpdated": "2026-10-21T00:13:19.826Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "d857d60ea1f7",
@@ -323931,8 +324411,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-10-20T06:26:22.839Z",
-      "dateUpdated": "2026-10-21T00:13:19.826Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "9c43bd55c796",
@@ -324115,8 +324595,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-09-11T03:51:52.109Z",
-      "dateUpdated": "2026-09-11T23:39:52.593Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "3e08c384e72a",
@@ -324207,8 +324687,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-08-08T10:12:11.249Z",
-      "dateUpdated": "2026-09-08T23:44:28.700Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "92c89b36cfa1",
@@ -324345,8 +324825,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-07-27T08:12:58.774Z",
-      "dateUpdated": "2026-07-27T22:49:41.043Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "4781a037296c",
@@ -324667,8 +325147,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-06-24T01:42:21.192Z",
-      "dateUpdated": "2026-06-24T22:58:23.343Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "b419feb0c5c1",
@@ -334354,6 +334834,29 @@
       "datePosted": "2026-09-27T00:00:17.413Z",
       "dateUpdated": "2026-10-07T01:05:59.190Z",
       "active": false
+    },
+    {
+      "id": "7db375e5d236",
+      "company": "Manila Recruitment",
+      "title": "Senior Corporate Counsel - #35442",
+      "locations": [
+        "Malvar, Batangas, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "senior",
+      "function": "legal",
+      "industry": "recruitment",
+      "companyType": "agency",
+      "metro": [
+        "calabarzon"
+      ],
+      "url": "https://apply.workable.com/j/AB1645A893",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
     },
     {
       "id": "2170beeb7ad4",
@@ -413499,6 +414002,29 @@
       "active": true
     },
     {
+      "id": "ac9a0e358b72",
+      "company": "MultiplyMii",
+      "title": "Packaging Graphic Designer",
+      "locations": [
+        "Remote Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "design",
+      "industry": "staffing",
+      "companyType": "agency",
+      "metro": [
+        "remote-ph"
+      ],
+      "url": "https://jobs.ashbyhq.com/multiplymii/c34e6398-8e60-4677-9fdb-b47c8f670d82",
+      "source": "ashby",
+      "employmentType": "full-time",
+      "salary": "₱50K – ₱75K per month",
+      "datePosted": "2026-12-23T03:44:23.180Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "b763b04cc265",
       "company": "MultiplyMii",
       "title": "Clinical AI Support Specialist",
@@ -413794,8 +414320,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-03T16:37:23.283Z",
-      "dateUpdated": "2026-12-19T00:57:31.757Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "5f8db1bec41c",
@@ -414024,8 +414550,8 @@
       "employmentType": "full-time",
       "salary": "₱45K – ₱70K per month",
       "datePosted": "2026-11-23T04:38:05.484Z",
-      "dateUpdated": "2026-11-24T05:40:13.350Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "ef5a9bb269b1",
@@ -414139,8 +414665,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-11-12T08:37:09.669Z",
-      "dateUpdated": "2026-11-14T01:53:41.759Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "d310304e2cc4",
@@ -414507,8 +415033,8 @@
       "employmentType": "full-time",
       "salary": "₱55K – ₱75K per month • SSS, PhilHealth, Pag-ibig, HMO",
       "datePosted": "2026-10-21T10:47:40.976Z",
-      "dateUpdated": "2026-11-19T02:52:16.752Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "11476246ea62",
@@ -433673,8 +434199,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-10-13T00:00:00.000Z",
-      "dateUpdated": "2026-12-15T15:50:30.260Z",
-      "active": false
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
     },
     {
       "id": "3a69e311edbd",
@@ -436137,6 +436663,29 @@
       "active": false
     },
     {
+      "id": "778d9938bc86",
+      "company": "Pearl Talent",
+      "title": "Remote Executive Assistant",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "operations",
+      "industry": "recruitment",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/3537F2A6F5",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "89161c2dd104",
       "company": "Pearl Talent",
       "title": "Remote Walmart Marketplace Specialist",
@@ -436294,8 +436843,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-08T00:00:00.000Z",
-      "dateUpdated": "2026-12-09T06:15:28.086Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "f9c8d2e2e5e7",
@@ -436317,8 +436866,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-07T00:00:00.000Z",
-      "dateUpdated": "2026-12-08T07:19:51.695Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "a69f8f502501",
@@ -436386,8 +436935,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-01T00:00:00.000Z",
-      "dateUpdated": "2026-12-02T17:06:08.391Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "6afc8b63a521",
@@ -436593,8 +437142,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-11-18T00:00:00.000Z",
-      "dateUpdated": "2026-11-19T02:52:16.752Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "e19b43a2d84e",
@@ -436800,8 +437349,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-10-27T00:00:00.000Z",
-      "dateUpdated": "2026-10-28T00:48:46.221Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "f5cd7d6e7317",
@@ -436892,8 +437441,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-10-14T00:00:00.000Z",
-      "dateUpdated": "2026-10-15T00:10:41.955Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "0403d18265e8",
@@ -492648,6 +493197,29 @@
       "active": false
     },
     {
+      "id": "9678bb48bb56",
+      "company": "Remote Employee PH",
+      "title": "Chief Financial Officer (CFO)",
+      "locations": [
+        "San Fernando, Pampanga, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "senior",
+      "function": "finance",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "clark-pampanga"
+      ],
+      "url": "https://www.careers-page.com/remote-employee-ph/job/4R7W7Y47",
+      "source": "manatal",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-24T02:01:23.062Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "649082ddf3cc",
       "company": "Remote Employee PH",
       "title": "Medical Biller",
@@ -493748,8 +494320,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-08-14T22:11:36.865Z",
-      "dateUpdated": "2026-09-15T23:48:29.487Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "21764fd01825",
@@ -498776,6 +499348,75 @@
       "active": false
     },
     {
+      "id": "0abed4c9bc06",
+      "company": "Satellite Office",
+      "title": "Procure to Pay Assistant Manager (WFO)",
+      "locations": [
+        "Pasig, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "senior",
+      "function": "finance",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://satelliteoffice-1742766257.teamtailor.com/jobs/8937752-procure-to-pay-assistant-manager-wfo",
+      "source": "teamtailor",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-23T02:11:21.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "25aaa2b5876a",
+      "company": "Satellite Office",
+      "title": "Vendor Coordinator, Facilities Maintenance (WFH)",
+      "locations": [
+        "Pasig, Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "operations",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://satelliteoffice-1742766257.teamtailor.com/jobs/8937691-vendor-coordinator-facilities-maintenance-wfh",
+      "source": "teamtailor",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-23T00:31:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "f7fde1cf0d6e",
+      "company": "Satellite Office",
+      "title": "Dispatcher, Facilities Maintenance (WFH)",
+      "locations": [
+        "Pasig, Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "operations",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://satelliteoffice-1742766257.teamtailor.com/jobs/8937690-dispatcher-facilities-maintenance-wfh",
+      "source": "teamtailor",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-23T00:30:58.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "f7d0cb0d154f",
       "company": "Satellite Office",
       "title": "Project Manager - Sales Operations & Fulfillment",
@@ -501348,8 +501989,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-10-26T03:53:40.000Z",
-      "dateUpdated": "2026-10-27T00:58:48.665Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "480991e5dcf0",
@@ -506445,8 +507086,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-18T06:32:01.812Z",
-      "dateUpdated": "2026-12-19T00:57:31.757Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "c49d78e102a5",
@@ -525355,6 +525996,29 @@
       "active": true
     },
     {
+      "id": "e35b8d0a227d",
+      "company": "Smartsourcing",
+      "title": "Operational Support",
+      "locations": [
+        "Cebu City, Cebu, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "unknown",
+      "function": "customer-support",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "cebu"
+      ],
+      "url": "https://www.careers-page.com/smartsourcing-bpo/job/V67RYW66",
+      "source": "manatal",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-24T02:01:23.062Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "59a5fec77769",
       "company": "Smartsourcing",
       "title": "Collections Operations Executive (APAC)",
@@ -526942,6 +527606,29 @@
       "active": true
     },
     {
+      "id": "a2dec3281664",
+      "company": "Sourcefit",
+      "title": "HR and Payroll Specialist",
+      "locations": [
+        "Bridgetowne, Quezon City, PH"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "finance",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://sourcefit.breezy.hr/p/9c561f93977d-hr-and-payroll-specialist",
+      "source": "breezy",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T03:08:29.360Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "90c7336a35b4",
       "company": "Sourcefit",
       "title": "HR, Payroll & Office Administrator",
@@ -526984,8 +527671,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-21T04:31:09.750Z",
-      "dateUpdated": "2026-12-22T02:56:17.026Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "f3bc60efefdb",
@@ -527214,8 +527901,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-11T05:47:45.390Z",
-      "dateUpdated": "2026-12-11T11:14:26.741Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "c39083db6c5e",
@@ -535627,14 +536314,37 @@
       "active": true
     },
     {
+      "id": "1650e74b80a2",
+      "company": "STAFFVIRTUAL",
+      "title": "Lead Generation Team Leader - Day Shift (Remote)",
+      "locations": [
+        "Metro Manila, Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "senior",
+      "function": "sales",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://www.careers-page.com/staffvirtualph/job/W39V98R6",
+      "source": "manatal",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-24T02:01:23.062Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "109da3e3ef6f",
       "company": "STAFFVIRTUAL",
-      "title": "Sales Development Representative (Remote)",
+      "title": "Lead Generation Specialist - Day Shift (Remote)",
       "locations": [
         "Manila, Metro Manila, Philippines"
       ],
       "workSetup": "remote",
-      "level": "entry",
+      "level": "unknown",
       "function": "sales",
       "industry": "outsourcing",
       "companyType": "agency",
@@ -535646,7 +536356,7 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-12-23T01:51:05.353Z",
-      "dateUpdated": "2026-12-23T01:51:05.353Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
       "active": true
     },
     {
@@ -540982,8 +541692,8 @@
       "employmentType": "full-time",
       "salary": "₱18,000 / month",
       "datePosted": "2026-12-22T10:38:53.617Z",
-      "dateUpdated": "2026-12-23T01:51:05.353Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "d80f33e52a9c",
@@ -542364,6 +543074,52 @@
       "datePosted": "2026-04-16T00:00:00.000Z",
       "dateUpdated": "2026-06-17T23:16:09.762Z",
       "active": false
+    },
+    {
+      "id": "943775ca3905",
+      "company": "Sutherland",
+      "title": "Operations Director | Banking Accounts",
+      "locations": [
+        "Mabalacat City, Central Luzon, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "senior",
+      "function": "operations",
+      "industry": "outsourcing",
+      "companyType": "direct",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Sutherland/744000168704339",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T09:22:02.327Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
+      "id": "322ea5d8794a",
+      "company": "Sutherland",
+      "title": "Operations Manager | Banking Services",
+      "locations": [
+        "San Fernando, Central Luzon, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "senior",
+      "function": "operations",
+      "industry": "outsourcing",
+      "companyType": "direct",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Sutherland/744000168679489",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T05:26:05.978Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
     },
     {
       "id": "591c90b1fc1c",
@@ -607914,6 +608670,29 @@
       "active": false
     },
     {
+      "id": "26d0ae389794",
+      "company": "Treantly",
+      "title": "Account Manager",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "senior",
+      "function": "sales",
+      "industry": "staffing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/F02778F1B3",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": true
+    },
+    {
       "id": "65e5da40c0e3",
       "company": "Treantly",
       "title": "Executive Assistant to the CEO",
@@ -613615,6 +614394,29 @@
       "salary": null,
       "datePosted": "2026-02-10T01:11:46.287Z",
       "dateUpdated": "2026-07-19T22:40:23.603Z",
+      "active": true
+    },
+    {
+      "id": "a5a975252d10",
+      "company": "Twoconnect",
+      "title": "Estimating Administrator - Work From Home / Dayshift",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "other",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://apply.workable.com/j/E182D4B17B",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-23T00:00:00.000Z",
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
       "active": true
     },
     {
@@ -632692,8 +633494,8 @@
       "employmentType": "full-time",
       "salary": "$1,200 – $1,300 / month",
       "datePosted": "2026-08-05T01:27:01.077Z",
-      "dateUpdated": "2026-08-05T22:47:46.381Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "e131a74b345c",
@@ -640787,8 +641589,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-10-07T11:41:26.766Z",
-      "dateUpdated": "2026-10-30T01:25:01.971Z",
-      "active": true
+      "dateUpdated": "2026-12-24T02:01:23.062Z",
+      "active": false
     },
     {
       "id": "5d9f1eb16fe1",

@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,370 active listings from 327 companies** · updated 2026-12-23 01:51 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,369 active listings from 327 companies** · updated 2026-12-24 02:01 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -108,12 +108,9 @@ company's own application page. The data refreshes once a day.
 | **HelloFresh** | Junior Analytics Engineer | Manila, Manila, Philippines | [Apply](https://careers.hellofresh.com/global/en/job/8413409?gh_jid=8413409) | Nov 24 |
 | **Hitachi Solutions** | Jr. Billing Analyst (1 year fixed-term) | Taguig, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/HitachiSolutions/744000163386509) | Nov 24 |
 | **Esquire Financing** | Direct Sales Associate (Davao) | Davao City, Davao del Sur, Philippines | [Apply](https://www.careers-page.com/esquire/job/V677Y7WR) | Nov 24 |
-| **First Circle** | Finance Associate (Tax Compliance and Payroll) | Taguig, Philippines | [Apply](https://apply.workable.com/j/BC2F4F2B49) | Nov 24 |
 | **Esquire Financing** | Collections Associate (Early Stage) | Taguig, Metro Manila, Philippines | [Apply](https://www.careers-page.com/esquire/job/7X77W595) | Nov 24 |
 | **Esquire Financing** | Collections Associate (Negative Bucket) | Taguig, Metro Manila, Philippines | [Apply](https://www.careers-page.com/esquire/job/8XRR75WR) | Nov 24 |
 | **Esquire Financing** | Direct Sales Associate (Cebu) | Cebu City, Cebu, Philippines | [Apply](https://www.careers-page.com/esquire/job/V677Y76R) | Nov 24 |
-| **Kasa** | Leasing Sales Agent (International - Philippines) | Remote (Philippines) | [Apply](https://job-boards.greenhouse.io/kasa/jobs/8209171003) | Nov 23 |
-| **Lalamove** | Driver Operations Associate - Driver Assistance | Quezon City, Metro Manila | [Apply](https://jobs.lever.co/lalamove/bf44f80e-f99f-4eef-a3e7-a33d8b759984) | Nov 23 |
 
 ---
 
