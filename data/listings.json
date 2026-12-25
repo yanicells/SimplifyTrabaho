@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-24T02:01:23.062Z",
+  "updatedAt": "2026-12-25T01:58:19.325Z",
   "listings": [
     {
       "id": "16e8a85575e0",
@@ -87955,6 +87955,29 @@
       "active": false
     },
     {
+      "id": "78226a4ab1f5",
+      "company": "Anthesis Group",
+      "title": "Accountant - Accounts Payable",
+      "locations": [
+        "Manila, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "unknown",
+      "function": "finance",
+      "industry": "engineering",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://anthesisgroup.pinpointhq.com/en/postings/3e718152-ef4e-4d7a-b415-1c98a4d0fa78",
+      "source": "pinpoint",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-25T01:58:19.325Z",
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": true
+    },
+    {
       "id": "57a176636174",
       "company": "Anthesis Group",
       "title": "General Accountant",
@@ -127991,7 +128014,8 @@
       "company": "Clipboard Health",
       "title": "Client Support Specialist (Workplaces - B2B)",
       "locations": [
-        "Remote (Philippines)"
+        "Remote (Philippines)",
+        "Remote (APAC)"
       ],
       "workSetup": "remote",
       "level": "unknown",
@@ -128006,7 +128030,7 @@
       "employmentType": "full-time",
       "salary": "$12K - $18K",
       "datePosted": "2026-02-04T23:32:51.139Z",
-      "dateUpdated": "2026-06-30T23:02:17.833Z",
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
       "active": true
     },
     {
@@ -163496,8 +163520,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-01T08:47:16.463Z",
-      "dateUpdated": "2026-12-01T10:16:32.612Z",
-      "active": true
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": false
     },
     {
       "id": "fd0ab637a476",
@@ -183742,7 +183766,7 @@
     {
       "id": "40f07c40b88a",
       "company": "Expedock",
-      "title": "Carrier Development Representative (Pooling: Future Opportunities)",
+      "title": "Carrier Development Representative ",
       "locations": [
         "Philippines"
       ],
@@ -183759,7 +183783,7 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-07-08T22:55:00.494Z",
-      "dateUpdated": "2026-11-13T02:15:20.350Z",
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
       "active": true
     },
     {
@@ -203826,6 +203850,52 @@
       "active": false
     },
     {
+      "id": "161d28ec0b67",
+      "company": "Genpact",
+      "title": "Front Line Manager - Customer Care - Blended 5B",
+      "locations": [
+        "1901-G-Php: Balanga, Bataan Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "senior",
+      "function": "customer-support",
+      "industry": "outsourcing",
+      "companyType": "direct",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-Balanga-Bataan-Philippines/Front-Line-Manager---Customer-Care---Blended-5B_JR10037523",
+      "source": "workday",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-25T01:58:19.325Z",
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": true
+    },
+    {
+      "id": "67ec16f40f24",
+      "company": "Genpact",
+      "title": "Service Delivery Leader - T&S - Training Quality & Policy 3",
+      "locations": [
+        "1901-G-Php: G/F 5132 Bld, Alabang, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "senior",
+      "function": "hr",
+      "industry": "outsourcing",
+      "companyType": "direct",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1901-G-Php-GF-5132-Bld-Alabang-Philippines/Service-Delivery-Leader---T-S---Training-Quality---Policy-3_JR10043064",
+      "source": "workday",
+      "employmentType": "unknown",
+      "salary": null,
+      "datePosted": "2026-12-25T01:58:19.325Z",
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": true
+    },
+    {
       "id": "5245b4a61df1",
       "company": "Genpact",
       "title": "Service Delivery Leader - Customer Care - Voice 3",
@@ -204443,8 +204513,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-12-07T02:56:11.125Z",
-      "dateUpdated": "2026-12-07T02:56:11.125Z",
-      "active": true
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": false
     },
     {
       "id": "0eabfaa5e9de",
@@ -205064,8 +205134,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-11-14T01:53:41.759Z",
-      "dateUpdated": "2026-11-14T01:53:41.759Z",
-      "active": true
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": false
     },
     {
       "id": "c42919762504",
@@ -255280,8 +255350,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-02T00:00:00.000Z",
-      "dateUpdated": "2026-12-22T02:56:17.026Z",
-      "active": true
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": false
     },
     {
       "id": "0e83c507c779",
@@ -289503,6 +289573,29 @@
       "salary": null,
       "datePosted": "2026-09-27T00:00:17.413Z",
       "dateUpdated": "2026-09-27T00:00:17.413Z",
+      "active": true
+    },
+    {
+      "id": "84586896f114",
+      "company": "ISTA Personnel Solutions",
+      "title": "Accounting Team Lead | Get a 25K Signing Bonus",
+      "locations": [
+        "Mandaluyong, Philippines"
+      ],
+      "workSetup": "unknown",
+      "level": "senior",
+      "function": "finance",
+      "industry": "outsourcing",
+      "companyType": "agency",
+      "metro": [
+        "ncr"
+      ],
+      "url": "https://apply.workable.com/j/1F04C7222A",
+      "source": "workable",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-24T00:00:00.000Z",
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
       "active": true
     },
     {
@@ -432312,6 +432405,29 @@
       "active": false
     },
     {
+      "id": "679f5fd03409",
+      "company": "Our Assistants",
+      "title": "Implementation Specialist (Client Success/Onboarding)",
+      "locations": [
+        "Philippines"
+      ],
+      "workSetup": "remote",
+      "level": "unknown",
+      "function": "customer-support",
+      "industry": "staffing",
+      "companyType": "agency",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://ourassistants.breezy.hr/p/06466a4b66b7-implementation-specialist-client-success-onboarding",
+      "source": "breezy",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-24T20:16:12.006Z",
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": true
+    },
+    {
       "id": "22316e70cb9f",
       "company": "Our Assistants",
       "title": "Account Manager",
@@ -484430,8 +484546,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-11-25T00:31:31.796Z",
-      "dateUpdated": "2026-11-25T04:40:04.701Z",
-      "active": true
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": false
     },
     {
       "id": "f7e0907b0740",
@@ -548101,8 +548217,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2025-03-13T02:53:42.642Z",
-      "dateUpdated": "2026-12-02T17:06:08.391Z",
-      "active": false
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": true
     },
     {
       "id": "2646e7bfc88e",
@@ -641562,8 +641678,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-10-07T11:44:56.466Z",
-      "dateUpdated": "2026-10-30T01:25:01.971Z",
-      "active": true
+      "dateUpdated": "2026-12-25T01:58:19.325Z",
+      "active": false
     },
     {
       "id": "1aab8abb20f5",
