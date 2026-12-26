@@ -11,7 +11,7 @@ A free, auto-updated list of jobs at Philippine companies, covering all roles an
 Internships and entry-level roles are featured below. It's the PH counterpart of
 [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
-**14,369 active listings from 327 companies** · updated 2026-12-25 01:58 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
+**14,366 active listings from 327 companies** · updated 2026-12-26 01:54 UTC · [Browse and filter everything at simplifytrabaho.ycells.com](https://simplifytrabaho.ycells.com) · [How the listings get here](docs/PIPELINE.md)
 
 ## Where the listings come from
 
@@ -98,11 +98,6 @@ company's own application page. The data refreshes once a day.
 | **Lightspeed Commerce** | Sales Development Representative (Permanent work from home) | Manila | [Apply](https://jobs.ashbyhq.com/lightspeedhq/04b6eb83-e5e7-4604-9fa8-a574e1990e7d) | Nov 27 |
 | **Aprio** | Aprio PH - Associate, CAAS \| Back Office Solutions | Clark, Pampanga; Makati City, Metro Manila | [Apply](https://jobs.lever.co/Aprio/cd0482f6-a482-4f56-abad-c6dc2fe40b4c) | Nov 26 |
 | **Universal Leaf Philippines** | PAD Associate | Cagayan Valley, Philippines | [Apply](https://www.careers-page.com/universal-leaf/job/RYWW9R7R) | Nov 26 |
-| **Angkas** | Procurement Associate | Makati City, Philippines | [Apply](https://apply.workable.com/j/CCC0C687CC) | Nov 26 |
-| **Angkas** | Procurement Associate (Fixed-Term) | Makati City, Philippines | [Apply](https://apply.workable.com/j/571ED2C703) | Nov 26 |
-| **Angkas** | Customer Experience Associate | Makati City, Philippines | [Apply](https://apply.workable.com/j/344142AC50) | Nov 26 |
-| **Palmetto** | Tech Support Specialist I (Spanish Bilingual) | Remote - Philippines | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5492143008) | Nov 25 |
-| **Expeditors** | Tax Compliance Associate | Paranaque, NCR, Philippines | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000163603609) | Nov 25 |
 
 ---
 

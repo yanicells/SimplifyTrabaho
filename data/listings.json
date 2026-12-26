@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-25T01:58:19.325Z",
+  "updatedAt": "2026-12-26T01:54:20.164Z",
   "listings": [
     {
       "id": "16e8a85575e0",
@@ -47682,6 +47682,52 @@
       "active": true
     },
     {
+      "id": "10b8cd2805ee",
+      "company": "Accor",
+      "title": "Reservations Manager",
+      "locations": [
+        "Malay, Western Visayas, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "senior",
+      "function": "hospitality",
+      "industry": "hospitality",
+      "companyType": "direct",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000168971299",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-25T08:38:11.000Z",
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": true
+    },
+    {
+      "id": "02292ecdd675",
+      "company": "Accor",
+      "title": "Director of Revenue Management",
+      "locations": [
+        "Malay, Western Visayas, Philippines"
+      ],
+      "workSetup": "hybrid",
+      "level": "senior",
+      "function": "other",
+      "industry": "hospitality",
+      "companyType": "direct",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000168971229",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-25T08:36:08.181Z",
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": true
+    },
+    {
       "id": "f0d35278e112",
       "company": "Accor",
       "title": "Assistant Outlet Manager (Hotel Franchised) ",
@@ -48161,8 +48207,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-11-20T09:03:51.288Z",
-      "dateUpdated": "2026-11-21T02:54:34.352Z",
-      "active": true
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": false
     },
     {
       "id": "67add6765b58",
@@ -50185,8 +50231,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-09-23T10:46:35.100Z",
-      "dateUpdated": "2026-09-27T00:00:17.413Z",
-      "active": true
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": false
     },
     {
       "id": "b6a5438b0c29",
@@ -435861,12 +435907,12 @@
     {
       "id": "b1f978827690",
       "company": "Pax8",
-      "title": "Technical Business Analyst",
+      "title": "Jr. Technical Business Analyst",
       "locations": [
         "Philippines"
       ],
       "workSetup": "unknown",
-      "level": "unknown",
+      "level": "entry",
       "function": "other",
       "industry": "it-services",
       "companyType": "direct",
@@ -435878,7 +435924,7 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-10-23T00:14:21.467Z",
-      "dateUpdated": "2026-11-03T03:07:56.194Z",
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
       "active": true
     },
     {
@@ -435993,8 +436039,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-10-07T01:05:59.190Z",
-      "dateUpdated": "2026-10-07T01:05:59.190Z",
-      "active": true
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": false
     },
     {
       "id": "3aaa19d890cb",
@@ -436039,8 +436085,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-09-27T00:00:17.413Z",
-      "dateUpdated": "2026-09-27T00:00:17.413Z",
-      "active": true
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": false
     },
     {
       "id": "3ef4ab67da78",
@@ -436062,8 +436108,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-09-27T00:00:17.413Z",
-      "dateUpdated": "2026-11-10T03:52:51.869Z",
-      "active": false
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": true
     },
     {
       "id": "b56a76ede83d",
@@ -436108,8 +436154,8 @@
       "employmentType": "unknown",
       "salary": null,
       "datePosted": "2026-09-27T00:00:17.413Z",
-      "dateUpdated": "2026-10-15T23:57:23.136Z",
-      "active": true
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": false
     },
     {
       "id": "cb6510624ef4",
@@ -443955,6 +444001,29 @@
       "active": true
     },
     {
+      "id": "0cd6ae91db3d",
+      "company": "Pilmico",
+      "title": "Warehouse & Inventory Supervisor",
+      "locations": [
+        "Iligan, Northern Mindanao, Philippines"
+      ],
+      "workSetup": "onsite",
+      "level": "senior",
+      "function": "operations",
+      "industry": "food",
+      "companyType": "direct",
+      "metro": [
+        "other-ph"
+      ],
+      "url": "https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000168974179",
+      "source": "smartrecruiters",
+      "employmentType": "full-time",
+      "salary": null,
+      "datePosted": "2026-12-25T12:39:20.570Z",
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": true
+    },
+    {
       "id": "9f67c9fbf481",
       "company": "Pilmico",
       "title": "Production Associate",
@@ -444020,8 +444089,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-21T01:33:22.965Z",
-      "dateUpdated": "2026-12-22T02:56:17.026Z",
-      "active": true
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": false
     },
     {
       "id": "2e0663215c15",
@@ -528477,8 +528546,8 @@
       "employmentType": "full-time",
       "salary": null,
       "datePosted": "2026-12-02T00:37:23.844Z",
-      "dateUpdated": "2026-12-02T17:06:08.391Z",
-      "active": true
+      "dateUpdated": "2026-12-26T01:54:20.164Z",
+      "active": false
     },
     {
       "id": "ead5e0e345fc",
